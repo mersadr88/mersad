@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حسابداری مهندس زهرا غواصی</title>
+<style>
+:root{--nav:#071426;--nav2:#10243d;--teal:#20c4ae;--teal2:#123b42;--ink:#e7eef8;--muted:#9aacc2;--line:#263b55;--bg:#09182b;--white:#10243a;--red:#ff7884;--amber:#f0bd63;--blue:#78a8ed;--shadow:0 8px 28px rgba(0,0,0,.18)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#173657 0,transparent 38%),var(--bg);color:var(--ink);font:13px Tahoma,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.layout{display:flex;min-height:100vh}.sidebar{width:264px;background:linear-gradient(180deg,#061326 0%,#0a1b30 55%,#0b2138 100%);color:#d8e2ee;position:fixed;right:0;top:0;bottom:0;overflow:auto;padding:19px 14px;z-index:5}.brand{display:flex;gap:11px;align-items:center;padding:4px 10px 21px;border-bottom:1px solid #2a3a50}.brandmark{height:43px;width:43px;border-radius:13px;background:linear-gradient(145deg,#20c3ad,#08796e);display:grid;place-items:center;color:white;font-size:23px;font-weight:bold;box-shadow:0 7px 18px #079b8733}.brand strong{font-size:17px;color:#fff;letter-spacing:-.5px}.brand small{display:block;color:#91a5bd;font-size:10px;margin-top:5px}.group-label{font-size:10px;color:#8094ad;margin:23px 11px 9px}.nav button{width:100%;border:0;background:transparent;color:#b9c7d8;text-align:right;padding:11px 12px;border-radius:9px;display:flex;align-items:center;gap:12px;margin:3px 0;font-size:12px;transition:.15s}.nav button:hover{background:#1a3049;color:#fff}.nav button.active{background:linear-gradient(90deg,#183c50,#1b3c50);color:#fff;box-shadow:inset -3px 0 var(--teal)}.nav .ni{font-size:17px;width:21px;text-align:center;color:#9eb4ca}.nav button.active .ni{color:#4bd0bd}.nav .count{margin-right:auto;background:#2b4059;border-radius:12px;padding:2px 7px;font-size:10px}.side-bottom{margin:25px 6px 8px;padding:13px;border:1px solid #2b3d53;border-radius:10px;color:#9fb0c4;font-size:10px;line-height:2}.side-bottom b{color:#e5edf6}.main{margin-right:264px;width:calc(100% - 264px);min-width:0}.topbar{height:68px;background:#0d2036;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 29px;position:sticky;top:0;z-index:4}.path{color:#91a5bd;font-size:11px}.path b{color:#e8f0fa;font-size:12px}.topright{display:flex;align-items:center;gap:18px}.topicon{border:0;background:#1a3049;width:34px;height:34px;border-radius:9px;color:#b8c9dc}.profile{display:flex;align-items:center;gap:9px;border-right:1px solid var(--line);padding-right:17px;color:#e7eef8}.avatar{width:34px;height:34px;border-radius:10px;background:#164b50;color:#61e0ce;display:grid;place-items:center;font-weight:bold}.profile small{display:block;color:#91a5bd;font-size:10px;margin-top:4px}.content{padding:25px 29px;max-width:1600px;margin:auto}.page{display:none}.page.show{display:block}.pagehead{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;gap:12px}.pagehead h1{font-size:20px;margin:0 0 7px;letter-spacing:-.4px}.pagehead p{margin:0;color:#8a96a6;font-size:11px}.head-actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:0;border-radius:8px;padding:10px 14px;background:var(--teal);color:#fff;font-size:11px;font-weight:bold;box-shadow:0 3px 8px #079b8724}.btn:hover{filter:brightness(.96)}.btn.secondary{background:#172e48;color:#dbe7f4;border:1px solid #304964;box-shadow:none}.btn.dark{background:#20354d}.btn.danger{background:#fff0f0;color:#bd4d57;box-shadow:none}.btn.small{padding:7px 10px}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-bottom:16px}.stat,.panel{background:linear-gradient(145deg,#122942,#0e2137);border:1px solid #263d58;border-radius:12px;box-shadow:var(--shadow)}.stat{padding:16px 17px;position:relative;overflow:hidden}.stat:after{content:"";position:absolute;left:-20px;bottom:-32px;width:85px;height:85px;border-radius:50%;background:var(--tint,#e8f6f3);opacity:.65}.stat-top{display:flex;justify-content:space-between;align-items:center;color:#a8bad0;font-size:11px}.stat-icon{width:34px;height:34px;border-radius:10px;background:#193b52;color:var(--teal);display:grid;place-items:center;font-size:17px}.stat strong{display:block;font-size:22px;margin:13px 0 6px;letter-spacing:-.4px}.stat small{font-size:10px;color:#9aacc2}.up{color:#078d70!important}.down{color:#c75b63!important}.cols{display:grid;grid-template-columns:1.5fr 1fr;gap:15px;margin-bottom:16px}.panel{padding:17px 18px;margin-bottom:15px}.panelhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px;gap:10px}.panelhead h3{font-size:13px;margin:0;color:#edf4fc}.sub{color:#91a5bd;font-size:10px}.chart{height:205px;display:flex;align-items:end;gap:15px;padding:12px 10px 24px;border-bottom:1px solid #edf0f4;background:repeating-linear-gradient(to bottom,transparent 0,transparent 49px,#edf1f5 50px);position:relative}.month{flex:1;height:100%;display:flex;align-items:end;justify-content:center;gap:4px;position:relative}.month i{display:block;width:13px;border-radius:5px 5px 0 0;background:#0ca18f}.month i:nth-child(2){background:#b5e4dc}.month label{position:absolute;bottom:-21px;font-size:9px;color:#8793a3}.legend{display:flex;gap:17px;margin-top:16px;color:#a8bad0;font-size:10px}.legend em{width:8px;height:8px;border-radius:50%;display:inline-block;margin-left:5px;background:#0ca18f}.legend em:nth-child(2){background:#b5e4dc}.donutrow{display:flex;align-items:center;justify-content:center;gap:22px;padding:14px 0}.donut{width:135px;height:135px;border-radius:50%;background:conic-gradient(#0b9b88 0 44%,#68c8b8 44% 71%,#f0c36d 71% 86%,#e9eef3 86%);display:grid;place-items:center}.donut:after{content:"گردش مالی";width:86px;height:86px;border-radius:50%;background:#10243a;display:grid;place-items:center;color:#7e8a9a;font-size:11px}.donutlabels{font-size:10px;color:#78869a;line-height:2.6}.donutlabels b{color:#34465c}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right}th{background:#142b44;color:#a8bad0;font-size:10px;font-weight:normal;padding:12px 13px;border-bottom:1px solid var(--line)}td{padding:12px 13px;border-bottom:1px solid #223952;font-size:11px;color:#d8e4f1}tbody tr:hover{background:#17314c}tbody tr:last-child td{border-bottom:0}.tag{display:inline-block;border-radius:20px;padding:5px 9px;font-size:9px;background:#e8f7f2;color:#078a70}.tag.warn{background:#fff5e5;color:#ad771c}.tag.bad{background:#fff0f0;color:#c24d59}.tag.info{background:#edf3ff;color:#4e75b6}.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.search,.control{border:1px solid #2a425e;border-radius:8px;padding:9px 11px;background:#0b1d31;color:#e2ebf5;outline:none;font-size:11px}.search{min-width:190px}.control:focus,.search:focus{border-color:#0b9b88}.filter{display:flex;gap:8px;align-items:center}.kpi-line{display:flex;gap:20px;flex-wrap:wrap;color:#8290a1;font-size:10px}.kpi-line b{color:#34465a}.formgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.field label{display:block;color:#a8bad0;font-size:10px;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;border:1px solid #2a425e;border-radius:8px;padding:10px;background:#0b1d31;color:#e2ebf5;outline:none;font-size:11px}.field textarea{min-height:70px;resize:vertical}.field input:focus,.field select:focus{border-color:var(--teal)}.form-actions{display:flex;gap:8px;margin-top:18px}.notice{padding:12px 14px;border-radius:9px;background:#fff8e9;color:#8c671f;font-size:10px;line-height:2;margin-bottom:14px;border:1px solid #f5e9cc}.notice.blue{background:#eff6ff;color:#47688e;border-color:#dce9fa}.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}.empty{text-align:center;color:#8d99a8;padding:35px}.money{font-variant-numeric:tabular-nums}.balance{font-weight:bold;color:#078b73}.negative{color:#c4515b}.footer{text-align:center;color:#8298b2;font-size:9px;padding:14px 0 4px}.modalback{position:fixed;inset:0;background:#0b1729a8;display:none;align-items:center;justify-content:center;padding:15px;z-index:20}.modalback.open{display:flex}.modal{background:#10243a;color:#e7eef8;border:1px solid #304964;border-radius:14px;width:min(720px,100%);max-height:90vh;overflow:auto;padding:22px;box-shadow:0 20px 70px #0003}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.modalhead h3{margin:0;font-size:15px}.x{border:0;background:#1b3550;color:#e7eef8;border-radius:8px;width:30px;height:30px}.mobilemenu{display:none}
+@media(max-width:1100px){.stats{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}.formgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.sidebar{width:100%;height:auto;bottom:auto;position:relative;padding:10px}.layout{display:block}.brand{padding-bottom:10px}.group-label,.side-bottom{display:none}.nav{display:flex;overflow:auto;gap:4px}.nav button{white-space:nowrap;width:auto;padding:9px}.main{margin:0;width:100%}.topbar{height:55px;padding:0 14px}.content{padding:15px}.pagehead{align-items:flex-start;flex-direction:column}.stats{gap:8px}.stat{padding:12px}.stat strong{font-size:18px}.formgrid,.split{grid-template-columns:1fr}.profile{padding-right:9px}.search{min-width:120px}.panel{padding:13px}}
+@media print{.sidebar,.topbar,.head-actions,.btn,.toolbar{display:none!important}.main{margin:0;width:100%}.content{padding:0}.page{display:none!important}.page.show{display:block!important}.panel,.stat{box-shadow:none;break-inside:avoid}}
+
+
+/* Final responsive layout: right vertical navigation, no horizontal page overflow */
+html,body{width:100%;min-height:100%;overflow-x:hidden}
+.layout{display:flex;min-height:100vh;width:100%;direction:rtl}
+.sidebar{position:fixed;right:0;top:0;bottom:0;width:250px;height:100dvh;overflow-y:auto;overflow-x:hidden}
+.main{margin-right:250px;margin-left:0;width:calc(100% - 250px);min-width:0;max-width:calc(100% - 250px)}
+.content{width:100%;max-width:1500px;margin:0 auto;padding:22px clamp(12px,2.2vw,28px)}
+.nav{display:flex;flex-direction:column;align-items:stretch;gap:3px;overflow:visible}
+.nav button{width:100%;max-width:100%;min-width:0;white-space:normal;line-height:1.65;justify-content:flex-start}
+.nav button .count{flex-shrink:0}
+.topbar{width:100%;min-width:0;padding-inline:clamp(10px,2vw,26px)}
+.page,.panel,.stat,.pagehead,.cols,.split,.formgrid{min-width:0;max-width:100%}
+.tablewrap{width:100%;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{min-width:620px}
+input,select,textarea{max-width:100%;min-width:0}
+img,svg,canvas{max-width:100%}
+@media(min-width:1200px){
+ .sidebar{width:260px}.main{margin-right:260px;width:calc(100% - 260px);max-width:calc(100% - 260px)}
+ .content{padding:26px 30px}
+}
+@media(min-width:721px) and (max-width:1199px){
+ .sidebar{width:220px}.main{margin-right:220px;width:calc(100% - 220px);max-width:calc(100% - 220px)}
+ .content{padding:18px 16px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cols{grid-template-columns:minmax(0,1fr)}
+ .formgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:720px){
+ .layout{display:flex!important;flex-direction:row!important;align-items:stretch}
+ .sidebar{position:fixed!important;right:0!important;left:auto!important;top:0!important;bottom:0!important;width:158px!important;height:100dvh!important;max-height:100dvh!important;padding:12px 8px!important;overflow-y:auto!important;z-index:30}
+ .brand{display:flex!important;gap:7px!important;padding:3px 2px 12px!important;align-items:center!important}
+ .brandmark{width:34px!important;height:34px!important;flex:0 0 34px!important;font-size:18px!important}
+ .brand strong{display:block!important;font-size:10px!important;line-height:1.8!important;white-space:normal!important;letter-spacing:0!important}
+ .brand small{display:block!important;font-size:8px!important;line-height:1.6!important}
+ .group-label{display:block!important;font-size:9px!important;margin:13px 5px 5px!important}
+ .nav{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:2px!important;overflow:visible!important}
+ .nav button,.nav button:not(.active),.nav button.active{display:flex!important;width:100%!important;min-height:37px!important;height:auto!important;white-space:normal!important;justify-content:flex-start!important;text-align:right!important;padding:7px 6px!important;font-size:9px!important;line-height:1.6!important;gap:6px!important}
+ .nav .ni,.nav button.active .ni{display:inline-flex!important;flex:0 0 17px!important;width:17px!important;font-size:14px!important;justify-content:center}
+ .nav .count{font-size:8px!important;padding:2px 5px!important}
+ .side-bottom{display:block!important;font-size:8px!important;padding:8px!important;margin:14px 2px 5px!important}
+ .main{display:block!important;position:relative!important;margin:0 158px 0 0!important;width:calc(100% - 158px)!important;max-width:calc(100% - 158px)!important;min-width:0!important}
+ .topbar{position:relative!important;height:auto!important;min-height:48px!important;padding:8px 9px!important;gap:6px!important;flex-wrap:wrap}
+ .path{font-size:9px!important;max-width:100%;overflow-wrap:anywhere}
+ .topright{gap:6px!important}
+ .profile{gap:5px!important;padding-right:7px!important}
+ .profile b{font-size:9px!important}
+ .profile small{font-size:8px!important}
+ .avatar{width:27px!important;height:27px!important;flex:0 0 27px}
+ .topicon{width:28px!important;height:28px!important}
+ .content{padding:10px 8px!important;width:100%!important;max-width:100%!important}
+ .pagehead{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:10px!important}
+ .pagehead h1{font-size:16px!important;line-height:1.7}
+ .pagehead p{font-size:9px!important;line-height:1.8}
+ .head-actions{width:100%;display:flex;flex-wrap:wrap;gap:6px}
+ .btn{font-size:9px!important;padding:8px 9px!important;max-width:100%}
+ .stats{grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
+ .stat{padding:11px!important}
+ .stat strong{font-size:17px!important;overflow-wrap:anywhere}
+ .cols,.split,.formgrid{grid-template-columns:minmax(0,1fr)!important;gap:9px!important}
+ .panel{padding:10px!important;margin-bottom:9px!important}
+ .panelhead{flex-wrap:wrap}
+ .toolbar,.filter{flex-wrap:wrap;max-width:100%}
+ .search{min-width:0!important;width:100%!important}
+ .field input,.field select,.field textarea,.control{width:100%;min-width:0;font-size:10px}
+ .notice{font-size:9px!important;padding:9px!important;overflow-wrap:anywhere}
+}
+@media(max-width:360px){
+ .sidebar{width:62px!important;padding:10px 5px!important}
+ .brand{justify-content:center!important;padding:2px 0 10px!important}
+ .brand>div:last-child{display:none!important}
+ .brandmark{width:38px!important;height:38px!important}
+ .group-label{font-size:0!important;height:7px!important;margin:8px 0 4px!important;padding:0!important;overflow:hidden}
+ .nav button,.nav button:not(.active),.nav button.active{justify-content:center!important;padding:9px 3px!important;font-size:0!important;min-height:39px!important}
+ .nav .ni,.nav button.active .ni{font-size:17px!important;flex:0 0 20px!important;width:20px!important}
+ .nav .count{display:none!important}
+ .side-bottom{display:none!important}
+ .main{margin-right:62px!important;width:calc(100% - 62px)!important;max-width:calc(100% - 62px)!important}
+ .topbar{padding:7px!important}
+ .topright{margin-right:auto}
+ .content{padding:9px 7px!important}
+ .stats{grid-template-columns:minmax(0,1fr)!important}
+}
+</style>
+
+<style>
+/* بازگشت به چیدمان هدر بالا و منوی افقی */
+html,body{width:100%;min-height:100%;overflow-x:hidden}
+.layout{display:block!important;width:100%!important;min-height:100vh}
+.sidebar{position:relative!important;inset:auto!important;width:100%!important;height:auto!important;max-height:none!important;overflow:visible!important;padding:12px clamp(12px,3vw,34px)!important;background:linear-gradient(110deg,#061326,#102b43)!important;border-bottom:1px solid #29425d}
+.brand{display:flex!important;align-items:center!important;gap:12px!important;padding:3px 4px 12px!important;border-bottom:1px solid #2a3d55!important}
+.brand strong{display:block!important;font-size:17px!important;line-height:1.8!important;white-space:normal!important}
+.brand small{display:block!important;font-size:10px!important;line-height:1.8!important}
+.brandmark{width:42px!important;height:42px!important;flex:0 0 42px!important}
+.sidebar>.group-label{display:none!important}
+.nav{display:flex!important;flex-direction:row!important;align-items:center!important;flex-wrap:nowrap!important;gap:6px!important;overflow-x:auto!important;overflow-y:hidden!important;padding:10px 0 2px!important;scrollbar-width:thin}
+.nav>.group-label{display:none!important}
+.nav button,.nav button:not(.active),.nav button.active{display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important;width:auto!important;max-width:none!important;min-height:40px!important;white-space:nowrap!important;font-size:11px!important;line-height:1.5!important;padding:9px 13px!important;border-radius:9px!important}
+.nav .ni,.nav button.active .ni{display:inline-block!important;flex:0 0 20px!important;width:20px!important;font-size:16px!important}
+.nav .count{margin-right:4px!important}
+.side-bottom{display:none!important}
+.main{display:block!important;position:relative!important;margin:0!important;width:100%!important;max-width:100%!important;min-width:0!important}
+.topbar{position:relative!important;width:100%!important;min-height:54px!important;height:auto!important;padding:10px clamp(12px,3vw,34px)!important}
+.content{width:100%!important;max-width:1500px!important;margin:0 auto!important;padding:22px clamp(12px,3vw,34px)!important}
+.page{width:100%;min-width:0}
+.stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cols{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+.split{grid-template-columns:repeat(2,minmax(0,1fr))}
+.formgrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tablewrap{max-width:100%;overflow-x:auto}
+@media(max-width:950px){
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cols{grid-template-columns:minmax(0,1fr)}
+ .formgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:650px){
+ .sidebar{padding:10px 10px 8px!important}
+ .brand{padding:2px 2px 9px!important}
+ .brand strong{font-size:14px!important}
+ .brand small{font-size:9px!important}
+ .nav{gap:5px!important;padding:8px 0 2px!important}
+ .nav button,.nav button:not(.active),.nav button.active{font-size:10px!important;min-height:37px!important;padding:8px 10px!important}
+ .nav .ni,.nav button.active .ni{font-size:14px!important;width:17px!important;flex-basis:17px!important}
+ .topbar{padding:9px 12px!important}
+ .content{padding:13px 10px!important}
+ .pagehead{align-items:flex-start!important;flex-direction:column!important}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+ .stat{padding:11px!important}
+ .stat strong{font-size:16px!important;overflow-wrap:anywhere}
+ .cols,.split,.formgrid{grid-template-columns:minmax(0,1fr)!important}
+ .panel{padding:11px!important}
+ .head-actions{flex-wrap:wrap}
+}
+@media(max-width:380px){
+ .stats{grid-template-columns:minmax(0,1fr)!important}
+}
+</style>
+
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+ <div class="brand"><div class="brandmark">ح</div><div><strong>حسابداری مهندس زهرا غواصی</strong><small>سامانه یکپارچه مالی و بازرگانی</small></div></div>
+ <div class="group-label">نمای کلی</div><nav class="nav" id="nav">
+ <button class="active" data-page="dashboard"><span class="ni">▦</span>داشبورد مدیریتی</button>
+ <div class="group-label">عملیات بازرگانی</div>
+ <button data-page="sales"><span class="ni">↗</span>فاکتورهای فروش <span class="count">۰</span></button>
+ <button data-page="purchases"><span class="ni">↙</span>فاکتورهای خرید</button>
+ <button data-page="inventory"><span class="ni">▤</span>انبار و موجودی</button>
+ <button data-page="parties"><span class="ni">♙</span>اشخاص و طرف‌حساب‌ها</button>
+ <div class="group-label">خزانه‌داری</div>
+ <button data-page="cash"><span class="ni">▣</span>صندوق و تنخواه</button>
+ <button data-page="banks"><span class="ni">▥</span>حساب‌های بانکی</button>
+ <button data-page="checks"><span class="ni">◷</span>چک‌های دریافتی و پرداختی <span class="count">۳</span></button>
+ <button data-page="receipts"><span class="ni">⇄</span>دریافت و پرداخت</button>
+ <div class="group-label">حسابداری و گزارش‌ها</div>
+ <button data-page="journal"><span class="ni">≡</span>اسناد حسابداری</button>
+ <button data-page="ledger"><span class="ni">▧</span>دفتر کل و معین</button>
+ <button data-page="balances"><span class="ni">⊞</span>تراز آزمایشی</button>
+ <button data-page="balanceSheet"><span class="ni">▥</span>ترازنامه</button>
+ <button data-page="reports"><span class="ni">◫</span>گزارش‌های مدیریتی</button>
+ <div class="group-label">مدیریت سامانه</div>
+ <button data-page="settings"><span class="ni">⚙</span>تنظیمات</button>
+ </nav>
+ <div class="side-bottom"><b>دوره مالی فعال</b><br>۱۴۰۵/۰۱/۰۱ تا ۱۴۰۵/۱۲/۲۹<br><span style="color:#50cdbb">●</span> شرکت نمونه · ریال</div>
+</aside>
+<main class="main">
+<header class="topbar"><div class="path">سامانه مالی <span style="padding:0 7px">/</span><b id="crumb">داشبورد مدیریتی</b></div><div class="topright"><button class="topicon" title="اعلان‌ها">♧</button><div class="profile"><div class="avatar">م</div><div><b style="font-size:11px">مدیر سیستم</b><small>دسترسی مدیر</small></div></div></div></header>
+<div class="content">
+<section class="page show" id="dashboard">
+ <div class="notice blue" style="margin-bottom:16px">نسخه عملیاتی محلی: اطلاعاتی که شما ثبت می‌کنید در همین مرورگر ذخیره می‌شود. اعداد نمونه قبلی حذف شده‌اند؛ برای انتقال اطلاعات از پشتیبان‌گیری استفاده کنید. این فایل به بانک، سامانه مالیاتی یا سرور آنلاین متصل نیست.</div>
+ <div class="head-actions" style="margin-bottom:16px"><button class="btn secondary" onclick="exportBackup()">⬇ دریافت پشتیبان اطلاعات</button><button class="btn secondary" onclick="document.getElementById('backupFile').click()">⬆ بازیابی پشتیبان</button><input id="backupFile" type="file" accept="application/json" hidden onchange="importBackup(event)"><button class="btn danger" onclick="clearLocalData()">پاک‌کردن اطلاعات ثبت‌شده</button></div>
+ <div class="pagehead"><div><h1>داشبورد مدیریتی</h1><p>نمای یکپارچه وضعیت مالی، عملیات و نقدینگی کسب‌وکار</p></div><div class="head-actions"><button class="btn secondary" onclick="window.print()">⌑ چاپ گزارش</button><button class="btn" onclick="openForm('journal')">＋ ثبت سند حسابداری</button></div></div>
+ <div class="stats">
+  <div class="stat" style="--accent:#078f7c;--tint:#e5f5f1"><div class="stat-top">فروش خالص دوره <span class="stat-icon">↗</span></div><strong>۸,۴۲۵,۰۰۰,۰۰۰</strong><small class="up">▲ ۸.۴٪ <span style="color:#8995a5">نسبت به دوره قبل</span></small></div>
+  <div class="stat" style="--accent:#4c79b9;--tint:#edf3fc"><div class="stat-top">مطالبات از مشتریان <span class="stat-icon">♙</span></div><strong>۱,۲۸۰,۰۰۰,۰۰۰</strong><small>از ۲۴ شخص بدهکار</small></div>
+  <div class="stat" style="--accent:#c18a31;--tint:#fff5e5"><div class="stat-top">بدهی به تأمین‌کنندگان <span class="stat-icon">⇄</span></div><strong>۷۶۵,۰۰۰,۰۰۰</strong><small>به ۱۱ شخص بستانکار</small></div>
+  <div class="stat" style="--accent:#8a6bb5;--tint:#f3eff9"><div class="stat-top">موجودی نقد و بانک <span class="stat-icon">▣</span></div><strong>۲,۳۴۰,۰۰۰,۰۰۰</strong><small class="up">صندوق و ۳ حساب بانکی</small></div>
+ </div>
+ <div class="cols">
+  <div class="panel"><div class="panelhead"><h3>روند درآمد و هزینه</h3><span class="sub">۶ ماه اخیر · میلیون ریال</span></div><div class="chart">
+   <div class="month"><i style="height:48%"></i><i style="height:30%"></i><label>تیر</label></div><div class="month"><i style="height:57%"></i><i style="height:38%"></i><label>مرداد</label></div><div class="month"><i style="height:53%"></i><i style="height:35%"></i><label>شهریور</label></div><div class="month"><i style="height:69%"></i><i style="height:43%"></i><label>مهر</label></div><div class="month"><i style="height:64%"></i><i style="height:47%"></i><label>آبان</label></div><div class="month"><i style="height:85%"></i><i style="height:54%"></i><label>آذر</label></div>
+  </div><div class="legend"><span><em></em>درآمد</span><span><em></em>هزینه</span></div></div>
+  <div class="panel"><div class="panelhead"><h3>ترکیب دارایی جاری</h3><span class="sub">نمونه تحلیلی</span></div><div class="donutrow"><div class="donut"></div><div class="donutlabels"><div><em style="background:#0b9b88"></em> <b>۴۴٪</b> بانک</div><div><em style="background:#68c8b8"></em> <b>۲۷٪</b> مطالبات</div><div><em style="background:#f0c36d"></em> <b>۱۵٪</b> موجودی کالا</div><div><em style="background:#e9eef3"></em> <b>۱۴٪</b> صندوق و سایر</div></div></div></div>
+ </div>
+ <div class="panel"><div class="panelhead"><h3>آخرین اسناد و رویدادها</h3><button class="btn secondary small" onclick="go('journal')">مشاهده دفتر اسناد ←</button></div><div class="tablewrap"><table><thead><tr><th>شماره سند</th><th>تاریخ</th><th>شرح رویداد</th><th>طرف حساب</th><th>بدهکار</th><th>بستانکار</th><th>وضعیت</th></tr></thead><tbody><tr><td>JV-1405-0184</td><td>۱۴۰۵/۰۹/۰۳</td><td>ثبت فروش کالا</td><td>شرکت پخش آریا</td><td>۲۴۵,۰۰۰,۰۰۰</td><td>۲۴۵,۰۰۰,۰۰۰</td><td><span class="tag">قطعی</span></td></tr><tr><td>JV-1405-0183</td><td>۱۴۰۵/۰۹/۰۲</td><td>واریز به حساب بانک</td><td>بانک ملت</td><td>۸۰,۰۰۰,۰۰۰</td><td>۸۰,۰۰۰,۰۰۰</td><td><span class="tag">قطعی</span></td></tr><tr><td>JV-1405-0182</td><td>۱۴۰۵/۰۹/۰۲</td><td>خرید کالا</td><td>بازرگانی سپهر</td><td>۱۳۵,۰۰۰,۰۰۰</td><td>۱۳۵,۰۰۰,۰۰۰</td><td><span class="tag warn">پیش‌نویس</span></td></tr></tbody></table></div></div>
+
+ <div class="stats" style="grid-template-columns:repeat(4,minmax(0,1fr));margin-top:2px">
+  <div class="stat"><div class="stat-top">حاشیه سود ناخالص <span class="stat-icon">٪</span></div><strong>۳۹٫۲٪</strong><small class="up">هدف مدیریتی: بالاتر از ۳۰٪</small></div>
+  <div class="stat"><div class="stat-top">نسبت جاری <span class="stat-icon">◉</span></div><strong>۲٫۸۵</strong><small class="up">توان پوشش بدهی کوتاه‌مدت</small></div>
+  <div class="stat"><div class="stat-top">میانگین وصول مطالبات <span class="stat-icon">◷</span></div><strong>۳۲ روز</strong><small>بر اساس اطلاعات نمونه</small></div>
+  <div class="stat"><div class="stat-top">چک‌های نزدیک سررسید <span class="stat-icon">▣</span></div><strong>۳ فقره</strong><small class="down">در ۷ روز آینده</small></div>
+ </div>
+ <div class="cols">
+  <div class="panel"><div class="panelhead"><h3>تحلیل سنی مطالبات مشتریان</h3><span class="sub">مانده مطالبات · ریال</span></div>
+   <div style="display:grid;gap:13px">
+    <div><div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:10px"><span>سررسید نشده</span><b>۶۸۰,۰۰۰,۰۰۰ · ۵۳٪</b></div><div style="height:8px;background:#203b56;border-radius:10px;overflow:hidden"><div style="width:53%;height:100%;background:#20c4ae;border-radius:10px"></div></div></div>
+    <div><div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:10px"><span>۱ تا ۳۰ روز تأخیر</span><b>۳۲۰,۰۰۰,۰۰۰ · ۲۵٪</b></div><div style="height:8px;background:#203b56;border-radius:10px;overflow:hidden"><div style="width:25%;height:100%;background:#6da9e8;border-radius:10px"></div></div></div>
+    <div><div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:10px"><span>۳۱ تا ۶۰ روز تأخیر</span><b>۱۸۰,۰۰۰,۰۰۰ · ۱۴٪</b></div><div style="height:8px;background:#203b56;border-radius:10px;overflow:hidden"><div style="width:14%;height:100%;background:#efbd63;border-radius:10px"></div></div></div>
+    <div><div style="display:flex;justify-content:space-between;margin-bottom:6px;font-size:10px"><span>بیش از ۶۰ روز</span><b>۱۰۰,۰۰۰,۰۰۰ · ۸٪</b></div><div style="height:8px;background:#203b56;border-radius:10px;overflow:hidden"><div style="width:8%;height:100%;background:#ff7884;border-radius:10px"></div></div></div>
+   </div>
+  </div>
+  <div class="panel"><div class="panelhead"><h3>هشدارها و پیشنهادهای مدیریتی</h3><span class="sub">اقدام‌های اولویت‌دار</span></div>
+   <div style="display:grid;gap:10px">
+    <div style="padding:11px 12px;border-radius:9px;background:#352b2b;border-right:3px solid #ff7884"><b style="color:#ff9ca4;font-size:11px">پیگیری مطالبات معوق</b><div style="font-size:10px;color:#c8d4e2;margin-top:5px">۲۸۰ میلیون ریال از مطالبات بیش از ۳۰ روز تأخیر دارد؛ فهرست مشتریان معوق بررسی شود.</div></div>
+    <div style="padding:11px 12px;border-radius:9px;background:#3a3325;border-right:3px solid #efbd63"><b style="color:#f5cd83;font-size:11px">کنترل موجودی انبار</b><div style="font-size:10px;color:#c8d4e2;margin-top:5px">۸ قلم کالا پایین‌تر از حد سفارش است؛ پیش از صدور سفارش خرید، موجودی شعب کنترل شود.</div></div>
+    <div style="padding:11px 12px;border-radius:9px;background:#17353b;border-right:3px solid #20c4ae"><b style="color:#63dfcf;font-size:11px">برنامه‌ریزی نقدینگی</b><div style="font-size:10px;color:#c8d4e2;margin-top:5px">سررسید ۳ چک طی هفته آینده با برنامه پرداخت تأمین‌کنندگان تطبیق داده شود.</div></div>
+   </div>
+  </div>
+ </div>
+ <div class="panel"><div class="panelhead"><h3>سررسیدهای نزدیک و اقدامات روز</h3><span class="sub">برنامه کنترل نقدینگی</span></div><div class="tablewrap"><table><thead><tr><th>سررسید</th><th>شرح</th><th>طرف حساب</th><th>مبلغ (ریال)</th><th>نوع</th><th>اقدام پیشنهادی</th></tr></thead><tbody><tr><td>۱۴۰۵/۰۹/۰۷</td><td>چک دریافتی ۷۸۳۲۱</td><td>شرکت پخش آریا</td><td>۱۸۰,۰۰۰,۰۰۰</td><td><span class="tag warn">دریافتی</span></td><td>تحویل به بانک و پیگیری وصول</td></tr><tr><td>۱۴۰۵/۰۹/۰۹</td><td>چک پرداختی ۹۲۱۱۴</td><td>بازرگانی سپهر</td><td>۱۲۰,۰۰۰,۰۰۰</td><td><span class="tag bad">پرداختی</span></td><td>تأمین موجودی حساب</td></tr><tr><td>۱۴۰۵/۰۹/۱۰</td><td>فاکتور خرید PU-0091</td><td>بازرگانی سپهر</td><td>۸۵,۰۰۰,۰۰۰</td><td><span class="tag info">بدهی</span></td><td>بررسی برنامه پرداخت</td></tr></tbody></table></div></div>
+ 
+
+
+<div class="footer">پیش‌نمایش حرفه‌ای رابط حسابداری · داده‌های مالی و مانده‌ها ساختگی و صرفاً جهت نمایش هستند.</div>
+</section>
+
+<section class="page" id="settings">
+ <div class="pagehead"><div><h1>تنظیمات سامانه</h1><p>مشخصات کسب‌وکار، فاکتورها، مالیات، پشتیبان‌گیری و تنظیمات عمومی</p></div><button class="btn" onclick="saveSettings()">ذخیره تنظیمات</button></div>
+ <div class="cols">
+  <div class="panel">
+   <div class="panelhead"><h3>مشخصات مجموعه</h3></div>
+   <div class="formgrid">
+    <div class="field"><label>نام مجموعه / صاحب کسب‌وکار</label><input id="setCompany" value="حسابداری مهندس زهرا غواصی"></div>
+    <div class="field"><label>عنوان سامانه</label><input id="setSubtitle" value="سامانه یکپارچه مالی و بازرگانی"></div>
+    <div class="field"><label>شماره تماس</label><input id="setPhone" inputmode="tel"></div>
+    <div class="field"><label>شناسه ملی / کد اقتصادی</label><input id="setNational"></div>
+    <div class="field"><label>استان / شهر</label><input id="setCity"></div>
+    <div class="field"><label>نشانی</label><input id="setAddress"></div>
+   </div>
+  </div>
+  <div class="panel">
+   <div class="panelhead"><h3>تنظیمات مالی و فاکتور</h3></div>
+   <div class="formgrid">
+    <div class="field"><label>واحد پول</label><select id="setCurrency"><option>ریال</option><option>تومان</option></select></div>
+    <div class="field"><label>درصد مالیات پیش‌فرض</label><input id="setTax" type="number" min="0" max="100" step="0.01"></div>
+    <div class="field"><label>پیشوند فاکتور فروش</label><input id="setPrefix"></div>
+    <div class="field"><label>شماره بعدی فاکتور</label><input id="setNextInvoice" type="number" min="1"></div>
+    <div class="field"><label>سال / دوره مالی</label><input id="setPeriod" placeholder="مثلاً ۱۴۰۵"></div>
+    <div class="field"><label>موجودی منفی مجاز باشد؟</label><select id="setNegative"><option value="no">خیر، کنترل موجودی فعال باشد</option><option value="yes">بله</option></select></div>
+   </div>
+  </div>
+ </div>
+ <div class="panel">
+  <div class="panelhead"><h3>پشتیبان‌گیری و نگهداری اطلاعات</h3></div>
+  <p class="muted">اطلاعات در حافظه همین مرورگر ذخیره می‌شود. برای جلوگیری از ازدست‌رفتن اطلاعات، به‌صورت منظم فایل پشتیبان بگیرید و در دستگاه امن نگهداری کنید.</p>
+  <div class="head-actions">
+   <button class="btn" onclick="exportBackup()">دریافت فایل پشتیبان</button>
+   <button class="btn secondary" onclick="document.getElementById('backupFile').click()">بازیابی فایل پشتیبان</button>
+   <button class="btn danger" onclick="clearLocalData()">پاک‌کردن تمام اطلاعات</button>
+  </div>
+  <div class="notice blue" style="margin-top:14px">این نسخه محلی است و به بانک، سامانه مالیاتی، شبکه بانکی یا سرور چندکاربره متصل نیست. پیش از استفاده رسمی، اطلاعات پایه و مانده‌های افتتاحیه را کنترل کنید.</div>
+ </div>
+</section>
+<section class="page" id="sales"><div class="pagehead"><div><h1>فاکتورهای فروش</h1><p>ثبت، پیگیری و مدیریت فروش نقدی و اعتباری</p></div><div class="head-actions"><button class="btn secondary" onclick="window.print()">چاپ</button><button class="btn" onclick="openForm('sale')">＋ فاکتور فروش جدید</button></div>
+ </div>
+ <div class="panel" id="invoiceStudio">
+  <div class="panelhead"><div><h3>صدور فاکتور حرفه‌ای</h3><div class="sub" style="margin-top:5px">اطلاعات مشتری و اقلام را وارد کنید؛ سپس پیش‌نمایش، چاپ یا تصویر فاکتور را دریافت کنید.</div></div><span class="tag">فاکتور فروش</span></div>
+  <div class="formgrid">
+   <div class="field"><label>نام مشتری / شرکت</label><input id="invCustomer" list="partyOptions" placeholder="نام مشتری"></div>
+   <div class="field"><label>شماره تماس</label><input id="invPhone" placeholder="شماره تماس مشتری"></div>
+   <div class="field"><label>تاریخ فاکتور</label><input id="invDate" value="۱۴۰۵/۰۹/۰۳"></div>
+   <div class="field"><label>شماره فاکتور</label><input id="invNumber" value="SL-0185"></div>
+   <div class="field"><label>شناسه / کد اقتصادی</label><input id="invId" placeholder="اختیاری"></div>
+   <div class="field"><label>توضیحات فاکتور</label><input id="invNote" placeholder="توضیحات یا شرایط پرداخت"></div>
+  </div>
+  <datalist id="productOptions"></datalist><datalist id="partyOptions"></datalist><div class="notice blue" style="margin-top:14px">برای افزودن کالا، کد یا نام کالای ثبت‌شده را در شرح ردیف وارد کنید؛ واحد و قیمت به‌صورت خودکار تکمیل می‌شود. کالا باید در انبار تعریف شده باشد.</div><div class="panelhead" style="margin-top:20px"><h3>اقلام فاکتور</h3><button class="btn secondary small" onclick="addInvoiceLine()">＋ افزودن ردیف</button></div>
+  <div class="tablewrap"><table id="invoiceLines"><thead><tr><th>شرح کالا / خدمات</th><th>تعداد</th><th>واحد</th><th>قیمت واحد (ریال)</th><th>تخفیف (ریال)</th><th>مبلغ کل (ریال)</th><th></th></tr></thead><tbody><tr><td><input class="control inv-desc" value="کالای نمونه" style="min-width:150px"></td><td><input class="control inv-qty" type="number" min="0" value="1" style="width:75px"></td><td><input class="control inv-unit" value="عدد" style="width:75px"></td><td><input class="control inv-price" type="number" min="0" value="1000000" style="width:130px"></td><td><input class="control inv-discount" type="number" min="0" value="0" style="width:110px"></td><td class="inv-total">۱,۰۰۰,۰۰۰</td><td><button class="btn danger small" onclick="removeInvoiceLine(this)">×</button></td></tr></tbody></table></div>
+  <div class="formgrid" style="margin-top:16px">
+   <div class="field"><label>درصد مالیات و عوارض</label><input id="invTax" type="number" min="0" max="100" value="10" oninput="calcInvoice()"></div>
+   <div class="field"><label>مبلغ دریافتی (ریال)</label><input id="invPaid" type="number" min="0" value="0" oninput="calcInvoice()"></div>
+   <div class="field"><label>روش تسویه</label><select id="invMethod"><option>نقدی</option><option>کارتخوان</option><option>واریز بانکی</option><option>چک</option><option>اعتباری</option><option>ترکیبی</option></select></div>
+  </div>
+  <div style="display:flex;justify-content:flex-end;margin-top:15px"><div style="width:min(360px,100%);background:#0a1c30;border:1px solid #2a425e;border-radius:10px;padding:14px;display:grid;gap:10px;font-size:11px">
+   <div style="display:flex;justify-content:space-between"><span>جمع ناخالص اقلام</span><b id="invGross">۱,۰۰۰,۰۰۰</b></div>
+   <div style="display:flex;justify-content:space-between"><span>جمع تخفیف</span><b id="invDiscountTotal">۰</b></div>
+   <div style="display:flex;justify-content:space-between"><span>مالیات و عوارض</span><b id="invTaxAmount">۱۰۰,۰۰۰</b></div>
+   <div style="display:flex;justify-content:space-between;border-top:1px solid #2a425e;padding-top:10px;font-size:14px"><b>مبلغ نهایی فاکتور</b><b id="invFinal" style="color:#53ddc9">۱,۱۰۰,۰۰۰ ریال</b></div>
+   <div style="display:flex;justify-content:space-between"><span>مانده قابل پرداخت</span><b id="invRemaining">۱,۱۰۰,۰۰۰</b></div>
+  </div></div>
+  <div class="form-actions" style="flex-wrap:wrap">
+   <button class="btn" onclick="saveInvoicePreview()">ثبت فاکتور در پیش‌نمایش</button>
+   <button class="btn secondary" onclick="printInvoice()">▤ چاپ فاکتور</button>
+   <button class="btn secondary" onclick="downloadInvoiceImage()">▧ دریافت تصویر فاکتور (PNG)</button>
+   <button class="btn secondary" onclick="shareInvoiceImage()">↗ ارسال تصویر فاکتور</button>
+  </div>
+  <div class="notice blue" style="margin-top:14px;margin-bottom:0">ارسال تصویر از طریق قابلیت اشتراک‌گذاری دستگاه در مرورگرهای پشتیبانی‌شده انجام می‌شود؛ در غیر این صورت تصویر PNG دانلود می‌شود تا در پیام‌رسان ارسال کنید. برای فاکتور رسمی مالیاتی، اتصال به سامانه مؤدیان و قواعد قانونی لازم است.</div>
+ </div>
+ <div class="stats"><div class="stat"><div class="stat-top">فروش امروز</div><strong>۳۴۵,۰۰۰,۰۰۰</strong><small>ریال</small></div><div class="stat"><div class="stat-top">فروش ماه</div><strong>۸,۴۲۵,۰۰۰,۰۰۰</strong><small>ریال</small></div><div class="stat"><div class="stat-top">فاکتورهای باز</div><strong>۱۲</strong><small>در انتظار تسویه</small></div><div class="stat"><div class="stat-top">مرجوعی فروش</div><strong>۲۴,۵۰۰,۰۰۰</strong><small>ریال</small></div></div><div class="panel"><div class="panelhead"><h3>فهرست فاکتورها</h3><div class="toolbar"><input class="search" placeholder="جست‌وجوی شماره یا مشتری" oninput="filterRows(this,'salesTable')"><select class="control"><option>همه وضعیت‌ها</option><option>تسویه‌شده</option><option>تسویه‌نشده</option></select></div></div><div class="tablewrap"><table id="salesTable"><thead><tr><th>شماره</th><th>تاریخ</th><th>مشتری</th><th>مبلغ کل (ریال)</th><th>دریافت</th><th>مانده</th><th>وضعیت</th><th>عملیات</th></tr></thead><tbody><tr><td>SL-0184</td><td>۱۴۰۵/۰۹/۰۳</td><td>شرکت پخش آریا</td><td>۲۴۵,۰۰۰,۰۰۰</td><td>۲۰۰,۰۰۰,۰۰۰</td><td class="negative">۴۵,۰۰۰,۰۰۰</td><td><span class="tag warn">بخشی تسویه</span></td><td><button class="btn secondary small" onclick="alert('جزئیات نمونه فاکتور')">جزئیات</button></td></tr><tr><td>SL-0183</td><td>۱۴۰۵/۰۹/۰۲</td><td>فروشگاه بهار</td><td>۱۸۰,۰۰۰,۰۰۰</td><td>۱۸۰,۰۰۰,۰۰۰</td><td class="balance">۰</td><td><span class="tag">تسویه‌شده</span></td><td><button class="btn secondary small">جزئیات</button></td></tr><tr><td>SL-0182</td><td>۱۴۰۵/۰۹/۰۱</td><td>علی رضایی</td><td>۹۵,۰۰۰,۰۰۰</td><td>۰</td><td class="negative">۹۵,۰۰۰,۰۰۰</td><td><span class="tag bad">تسویه‌نشده</span></td><td><button class="btn secondary small">جزئیات</button></td></tr></tbody></table></div></div></section>
+
+<section class="page" id="purchases"><div class="pagehead"><div><h1>فاکتورهای خرید</h1><p>خرید کالا، ثبت هزینه و کنترل بدهی تأمین‌کنندگان</p></div><button class="btn" onclick="openForm('purchase')">＋ فاکتور خرید جدید</button></div><div class="stats"><div class="stat"><div class="stat-top">خرید امروز</div><strong>۱۲۵,۰۰۰,۰۰۰</strong><small>ریال</small></div><div class="stat"><div class="stat-top">خرید ماه</div><strong>۵,۷۶۰,۰۰۰,۰۰۰</strong><small>ریال</small></div><div class="stat"><div class="stat-top">بدهی سررسیدشده</div><strong>۲۱۰,۰۰۰,۰۰۰</strong><small class="down">نیازمند پیگیری</small></div><div class="stat"><div class="stat-top">فاکتورهای باز</div><strong>۷</strong><small>در انتظار پرداخت</small></div></div><div class="panel"><div class="panelhead"><h3>فهرست خریدها</h3><input class="search" placeholder="جست‌وجو..." oninput="filterRows(this,'purchaseTable')"></div><div class="tablewrap"><table id="purchaseTable"><thead><tr><th>شماره</th><th>تاریخ</th><th>تأمین‌کننده</th><th>مبلغ (ریال)</th><th>پرداخت</th><th>مانده بدهی</th><th>وضعیت</th></tr></thead><tbody><tr><td>PU-0091</td><td>۱۴۰۵/۰۹/۰۳</td><td>بازرگانی سپهر</td><td>۱۳۵,۰۰۰,۰۰۰</td><td>۵۰,۰۰۰,۰۰۰</td><td class="negative">۸۵,۰۰۰,۰۰۰</td><td><span class="tag warn">بخشی پرداخت</span></td></tr><tr><td>PU-0090</td><td>۱۴۰۵/۰۹/۰۱</td><td>پخش مرکزی</td><td>۲۸۰,۰۰۰,۰۰۰</td><td>۲۸۰,۰۰۰,۰۰۰</td><td>۰</td><td><span class="tag">تسویه‌شده</span></td></tr></tbody></table></div></div></section>
+
+<section class="page" id="inventory"><div class="pagehead"><div><h1>انبار و موجودی کالا</h1><p>کارت کالا، کنترل ورود و خروج و ارزش موجودی</p></div><div class="head-actions"><button class="btn secondary" onclick="alert('نمونه: خروجی اکسل در نسخه نهایی')">⇩ خروجی</button><button class="btn" onclick="openForm('product')">＋ تعریف کالای جدید</button></div></div><div class="stats"><div class="stat"><div class="stat-top">تعداد اقلام فعال</div><strong id="skuCount">۱۲۸</strong><small>کد کالای فعال</small></div><div class="stat"><div class="stat-top">ارزش موجودی</div><strong>۱,۹۸۰,۰۰۰,۰۰۰</strong><small>ریال · بهای تمام‌شده نمونه</small></div><div class="stat"><div class="stat-top">کالاهای زیر حداقل</div><strong class="down">۸</strong><small>نیازمند سفارش</small></div><div class="stat"><div class="stat-top">گردش انبار ماه</div><strong>۳۶۴</strong><small>رسید و حواله</small></div></div><div class="panel"><div class="panelhead"><h3>کارت موجودی کالا</h3><div class="toolbar"><input class="search" placeholder="نام یا بارکد کالا" oninput="filterRows(this,'stockTable')"><select class="control"><option>همه انبارها</option><option>انبار اصلی</option><option>انبار شعبه</option></select></div></div><div class="tablewrap"><table id="stockTable"><thead><tr><th>کد</th><th>نام کالا</th><th>بارکد</th><th>واحد</th><th>موجودی</th><th>حداقل</th><th>میانگین بهای واحد</th><th>وضعیت</th></tr></thead><tbody id="stockRows"><tr><td>1001</td><td>کالای نمونه الف</td><td>6260001001</td><td>عدد</td><td>۴۸</td><td>۱۰</td><td>۲,۵۰۰,۰۰۰</td><td><span class="tag">موجود</span></td></tr><tr><td>1002</td><td>کالای نمونه ب</td><td>6260001002</td><td>بسته</td><td>۶</td><td>۱۲</td><td>۱,۸۰۰,۰۰۰</td><td><span class="tag bad">کمبود موجودی</span></td></tr><tr><td>1003</td><td>کالای نمونه ج</td><td>6260001003</td><td>عدد</td><td>۱۲۰</td><td>۲۰</td><td>۸۵۰,۰۰۰</td><td><span class="tag">موجود</span></td></tr></tbody></table></div></div><div class="notice">برای حسابداری انبار واقعی باید روش قیمت‌گذاری (میانگین موزون یا FIFO)، رسید/حواله، انبارگردانی، انتقال بین انبارها و ثبت بهای تمام‌شده به سند حسابداری متصل شود. این موارد در این نمونه نمایشی محاسبه نمی‌شوند.</div></section>
+
+<section class="page" id="parties"><div class="pagehead"><div><h1>اشخاص و طرف‌حساب‌ها</h1><p>پرونده مشتریان، فروشندگان، بدهکاران و بستانکاران</p></div><button class="btn" onclick="openForm('party')">＋ افزودن شخص</button></div><div class="panel"><div class="panelhead"><h3>دفتر اشخاص</h3><div class="toolbar"><input class="search" placeholder="نام، کد یا تلفن" oninput="filterRows(this,'partyTable')"><select class="control"><option>همه اشخاص</option><option>مشتری</option><option>تأمین‌کننده</option></select></div></div><div class="tablewrap"><table id="partyTable"><thead><tr><th>کد</th><th>نام شخص / شرکت</th><th>شناسه ملی</th><th>تلفن</th><th>نوع همکاری</th><th>مانده حساب (ریال)</th><th>ماهیت</th></tr></thead><tbody><tr><td>100</td><td>شرکت پخش آریا</td><td>۱۰۱۰۱۲۳۴۵۶۷</td><td>۰۷۱۳۲۲۲۲۲۲۲</td><td>مشتری</td><td>۲۴۵,۰۰۰,۰۰۰</td><td><span class="tag warn">بدهکار</span></td></tr><tr><td>101</td><td>بازرگانی سپهر</td><td>۱۰۱۰۹۸۷۶۵۴۳</td><td>۰۷۱۳۲۳۳۳۳۳۳</td><td>تأمین‌کننده</td><td>۸۵,۰۰۰,۰۰۰</td><td><span class="tag info">بستانکار</span></td></tr><tr><td>102</td><td>فروشگاه بهار</td><td>—</td><td>۰۹۱۷۰۰۰۰۰۰۰</td><td>مشتری</td><td>۰</td><td><span class="tag">تسویه</span></td></tr></tbody></table></div></div></section>
+
+<section class="page" id="cash"><div class="pagehead"><div><h1>صندوق و تنخواه‌گردان</h1><p>کنترل موجودی نقد، دریافت‌ها و پرداخت‌های صندوق</p></div><button class="btn" onclick="openForm('cash')">＋ ثبت گردش صندوق</button></div><div class="stats"><div class="stat"><div class="stat-top">موجودی صندوق اصلی</div><strong>۳۴۵,۰۰۰,۰۰۰</strong><small>ریال</small></div><div class="stat"><div class="stat-top">تنخواه‌گردان</div><strong>۲۵,۰۰۰,۰۰۰</strong><small>ریال</small></div><div class="stat"><div class="stat-top">دریافت امروز</div><strong>۹۸,۰۰۰,۰۰۰</strong><small class="up">ریال</small></div><div class="stat"><div class="stat-top">پرداخت امروز</div><strong>۴۲,۰۰۰,۰۰۰</strong><small class="down">ریال</small></div></div><div class="panel"><div class="panelhead"><h3>گردش صندوق</h3><span class="sub">مانده اول دوره: ۲۸۹,۰۰۰,۰۰۰ ریال</span></div><div class="tablewrap"><table id="cashTable"><thead><tr><th>تاریخ</th><th>شماره سند</th><th>شرح</th><th>دریافت</th><th>پرداخت</th><th>مانده</th></tr></thead><tbody><tr><td>۱۴۰۵/۰۹/۰۳</td><td>RC-0188</td><td>دریافت از مشتری</td><td class="balance">۸۰,۰۰۰,۰۰۰</td><td>—</td><td>۳۶۹,۰۰۰,۰۰۰</td></tr><tr><td>۱۴۰۵/۰۹/۰۳</td><td>PC-0072</td><td>هزینه حمل</td><td>—</td><td class="negative">۲۴,۰۰۰,۰۰۰</td><td>۳۴۵,۰۰۰,۰۰۰</td></tr></tbody></table></div></div></section>
+
+<section class="page" id="banks"><div class="pagehead"><div><h1>حساب‌های بانکی</h1><p>مانده بانک‌ها، انتقال وجه و مغایرت‌گیری بانکی</p></div><button class="btn" onclick="openForm('bank')">＋ افزودن حساب بانکی</button></div><div class="stats"><div class="stat"><div class="stat-top">جمع مانده بانک‌ها</div><strong>۱,۹۹۵,۰۰۰,۰۰۰</strong><small>ریال</small></div><div class="stat"><div class="stat-top">حساب‌های فعال</div><strong>۳</strong><small>بانک‌های متصل در دفتر</small></div><div class="stat"><div class="stat-top">واریز در انتظار</div><strong>۱۲۰,۰۰۰,۰۰۰</strong><small>ریال</small></div><div class="stat"><div class="stat-top">مغایرت باز</div><strong>۲</strong><small class="down">نیازمند بررسی</small></div></div><div class="panel"><div class="panelhead"><h3>فهرست حساب‌های بانکی</h3></div><div class="tablewrap"><table><thead><tr><th>بانک</th><th>شعبه</th><th>شماره حساب</th><th>شماره شبا</th><th>مانده دفتری</th><th>وضعیت</th></tr></thead><tbody><tr><td>بانک ملت</td><td>مرکزی</td><td>۱۲۳۴۵۶۷۸۹۰</td><td>IR** **** **** **** **** **** **</td><td>۱,۲۵۰,۰۰۰,۰۰۰</td><td><span class="tag">فعال</span></td></tr><tr><td>بانک تجارت</td><td>بازار</td><td>۲۳۴۵۶۷۸۹۰۱</td><td>IR** **** **** **** **** **** **</td><td>۵۴۵,۰۰۰,۰۰۰</td><td><span class="tag">فعال</span></td></tr><tr><td>بانک صادرات</td><td>مرکزی</td><td>۳۴۵۶۷۸۹۰۱۲</td><td>IR** **** **** **** **** **** **</td><td>۲۰۰,۰۰۰,۰۰۰</td><td><span class="tag">فعال</span></td></tr></tbody></table></div></div><div class="notice blue">مغایرت‌گیری بانکی در نسخه نهایی باید از طریق واردکردن صورت‌حساب بانک، تطبیق تراکنش‌ها و ثبت اقلام باز انجام شود.</div></section>
+
+<section class="page" id="checks"><div class="pagehead"><div><h1>مدیریت چک‌ها</h1><p>ثبت چک دریافتی و پرداختی، سررسید و وضعیت وصول</p></div><button class="btn" onclick="openForm('check')">＋ ثبت چک جدید</button></div><div class="stats"><div class="stat"><div class="stat-top">چک‌های دریافتی باز</div><strong>۴۸۰,۰۰۰,۰۰۰</strong><small>ریال</small></div><div class="stat"><div class="stat-top">چک‌های پرداختی باز</div><strong>۲۱۰,۰۰۰,۰۰۰</strong><small>ریال</small></div><div class="stat"><div class="stat-top">سررسید ۷ روز آینده</div><strong class="down">۳ فقره</strong><small>نیازمند پیگیری</small></div><div class="stat"><div class="stat-top">برگشتی</div><strong>۱ فقره</strong><small class="down">در انتظار تعیین تکلیف</small></div></div><div class="panel"><div class="panelhead"><h3>دفتر چک‌ها</h3><div class="toolbar"><input class="search" placeholder="شماره چک یا صاحب حساب" oninput="filterRows(this,'checkTable')"><select class="control"><option>همه چک‌ها</option><option>دریافتی</option><option>پرداختی</option></select></div></div><div class="tablewrap"><table id="checkTable"><thead><tr><th>نوع</th><th>شماره چک</th><th>بانک</th><th>صاحب حساب / ذی‌نفع</th><th>سررسید</th><th>مبلغ (ریال)</th><th>وضعیت</th></tr></thead><tbody><tr><td>دریافتی</td><td>۷۸۳۲۱</td><td>ملت</td><td>شرکت پخش آریا</td><td>۱۴۰۵/۰۹/۰۷</td><td>۱۸۰,۰۰۰,۰۰۰</td><td><span class="tag warn">در جریان وصول</span></td></tr><tr><td>پرداختی</td><td>۹۲۱۱۴</td><td>تجارت</td><td>بازرگانی سپهر</td><td>۱۴۰۵/۰۹/۰۹</td><td>۱۲۰,۰۰۰,۰۰۰</td><td><span class="tag info">نزد صندوق</span></td></tr><tr><td>دریافتی</td><td>۶۵۴۳۲</td><td>صادرات</td><td>فروشگاه بهار</td><td>۱۴۰۵/۰۸/۲۹</td><td>۷۵,۰۰۰,۰۰۰</td><td><span class="tag bad">برگشتی</span></td></tr></tbody></table></div></div></section>
+
+<section class="page" id="receipts"><div class="pagehead"><div><h1>دریافت و پرداخت</h1><p>رسید دریافت، حواله پرداخت و انتقال بین وجوه نقد</p></div><button class="btn" onclick="openForm('receipt')">＋ ثبت دریافت / پرداخت</button></div><div class="stats"><div class="stat"><div class="stat-top">دریافت ماه</div><strong>۲,۸۹۰,۰۰۰,۰۰۰</strong><small class="up">ریال</small></div><div class="stat"><div class="stat-top">پرداخت ماه</div><strong>۱,۷۴۰,۰۰۰,۰۰۰</strong><small>ریال</small></div><div class="stat"><div class="stat-top">دریافتنی باز</div><strong>۱,۲۸۰,۰۰۰,۰۰۰</strong><small>ریال</small></div><div class="stat"><div class="stat-top">پرداختنی باز</div><strong>۷۶۵,۰۰۰,۰۰۰</strong><small>ریال</small></div></div><div class="panel"><div class="panelhead"><h3>اسناد خزانه</h3><input class="search" placeholder="جست‌وجو..." oninput="filterRows(this,'receiptTable')"></div><div class="tablewrap"><table id="receiptTable"><thead><tr><th>شماره</th><th>تاریخ</th><th>نوع</th><th>طرف حساب</th><th>روش</th><th>مبلغ</th><th>شرح</th></tr></thead><tbody><tr><td>RC-0188</td><td>۱۴۰۵/۰۹/۰۳</td><td><span class="tag">دریافت</span></td><td>شرکت پخش آریا</td><td>بانک ملت</td><td>۸۰,۰۰۰,۰۰۰</td><td>تسویه بخشی فاکتور</td></tr><tr><td>PC-0072</td><td>۱۴۰۵/۰۹/۰۳</td><td><span class="tag bad">پرداخت</span></td><td>حمل‌ونقل جنوب</td><td>صندوق</td><td>۲۴,۰۰۰,۰۰۰</td><td>هزینه حمل</td></tr></tbody></table></div></div></section>
+
+<section class="page" id="journal"><div class="pagehead"><div><h1>اسناد حسابداری</h1><p>ثبت سند روزنامه، کنترل توازن بدهکار و بستانکار و وضعیت تأیید</p></div><button class="btn" onclick="openForm('journal')">＋ سند حسابداری جدید</button></div><div class="notice blue">اصل کنترل دوبل: جمع ستون بدهکار هر سند باید دقیقاً با جمع ستون بستانکار برابر باشد. اسناد نمونه در این صفحه صرفاً نمایشی هستند.</div><div class="panel"><div class="panelhead"><h3>دفتر ثبت اسناد</h3><div class="toolbar"><input class="search" placeholder="شماره سند یا شرح" oninput="filterRows(this,'journalTable')"><select class="control"><option>تمام وضعیت‌ها</option><option>قطعی</option><option>پیش‌نویس</option></select></div></div><div class="tablewrap"><table id="journalTable"><thead><tr><th>شماره سند</th><th>تاریخ</th><th>شرح</th><th>جمع بدهکار</th><th>جمع بستانکار</th><th>وضعیت</th><th>عملیات</th></tr></thead><tbody id="journalRows"><tr><td>JV-0184</td><td>۱۴۰۵/۰۹/۰۳</td><td>ثبت فروش کالا</td><td>۲۴۵,۰۰۰,۰۰۰</td><td>۲۴۵,۰۰۰,۰۰۰</td><td><span class="tag">قطعی</span></td><td>مشاهده</td></tr><tr><td>JV-0183</td><td>۱۴۰۵/۰۹/۰۲</td><td>واریز به بانک</td><td>۸۰,۰۰۰,۰۰۰</td><td>۸۰,۰۰۰,۰۰۰</td><td><span class="tag">قطعی</span></td><td>مشاهده</td></tr><tr><td>JV-0182</td><td>۱۴۰۵/۰۹/۰۲</td><td>خرید کالا</td><td>۱۳۵,۰۰۰,۰۰۰</td><td>۱۳۵,۰۰۰,۰۰۰</td><td><span class="tag warn">پیش‌نویس</span></td><td>مشاهده</td></tr></tbody></table></div></div></section>
+
+<section class="page" id="ledger"><div class="notice blue">گردش حساب‌ها از اسناد ثبت‌شده همین فایل محاسبه می‌شود؛ حساب‌های فاقد گردش نمایش داده نمی‌شوند.</div><div class="pagehead"><div><h1>دفتر کل و معین</h1><p>گردش حساب‌ها، مانده بدهکار و بستانکار و ریز اسناد</p></div><button class="btn secondary" onclick="window.print()">چاپ دفتر</button></div><div class="panel"><div class="formgrid" style="margin-bottom:17px"><div class="field"><label>حساب کل</label><select class="control"><option>۱۰۰۰ · دارایی‌های جاری</option><option>۱۱۰۰ · صندوق</option><option>۱۲۰۰ · بانک‌ها</option><option>۱۳۰۰ · حساب‌های دریافتنی</option><option>۲۰۰۰ · بدهی‌های جاری</option><option>۴۰۰۰ · درآمد فروش</option></select></div><div class="field"><label>از تاریخ</label><input class="control" value="۱۴۰۵/۰۱/۰۱"></div><div class="field"><label>تا تاریخ</label><input class="control" value="۱۴۰۵/۱۲/۲۹"></div></div><div class="panelhead"><h3>گردش حساب: دارایی‌های جاری</h3><span class="sub">واحد: ریال</span></div><div class="tablewrap"><table id="ledgerTable"><thead><tr><th>تاریخ</th><th>شماره سند</th><th>شرح</th><th>بدهکار</th><th>بستانکار</th><th>مانده</th><th>ماهیت</th></tr></thead><tbody><tr><td>۱۴۰۵/۰۱/۰۱</td><td>افتتاحیه</td><td>مانده اول دوره</td><td>۱,۲۰۰,۰۰۰,۰۰۰</td><td>—</td><td>۱,۲۰۰,۰۰۰,۰۰۰</td><td><span class="tag">بدهکار</span></td></tr><tr><td>۱۴۰۵/۰۹/۰۲</td><td>JV-0183</td><td>واریز به بانک</td><td>۸۰,۰۰۰,۰۰۰</td><td>—</td><td>۱,۲۸۰,۰۰۰,۰۰۰</td><td><span class="tag">بدهکار</span></td></tr><tr><td>۱۴۰۵/۰۹/۰۳</td><td>JV-0184</td><td>تسویه مشتری</td><td>—</td><td>۲۰۰,۰۰۰,۰۰۰</td><td>۱,۰۸۰,۰۰۰,۰۰۰</td><td><span class="tag">بدهکار</span></td></tr></tbody></table></div></div></section>
+
+<section class="page" id="balances"><div class="notice blue">تراز آزمایشی بر اساس اسناد ثبت‌شده محاسبه می‌شود. مانده‌های افتتاحیه را با سند افتتاحیه وارد کنید.</div><div class="pagehead"><div><h1>تراز آزمایشی</h1><p>کنترل مانده حساب‌های دفتر کل در یک تاریخ مشخص</p></div><button class="btn secondary" onclick="window.print()">چاپ تراز آزمایشی</button></div><div class="panel"><div class="toolbar" style="margin-bottom:16px"><div class="field"><label>تاریخ گزارش</label><input class="control" value="۱۴۰۵/۱۲/۲۹"></div><button class="btn" onclick="alert('گزارش نمونه تراز آزمایشی نمایش داده شد')">تهیه گزارش</button></div><div class="tablewrap"><table id="balancesTable"><thead><tr><th>کد حساب</th><th>عنوان حساب</th><th>مانده بدهکار</th><th>مانده بستانکار</th></tr></thead><tbody><tr><td>۱۱۰۰</td><td>صندوق</td><td>۳۴۵,۰۰۰,۰۰۰</td><td>—</td></tr><tr><td>۱۲۰۰</td><td>بانک‌ها</td><td>۱,۹۹۵,۰۰۰,۰۰۰</td><td>—</td></tr><tr><td>۱۳۰۰</td><td>حساب‌های دریافتنی</td><td>۱,۲۸۰,۰۰۰,۰۰۰</td><td>—</td></tr><tr><td>۲۱۰۰</td><td>حساب‌های پرداختنی</td><td>—</td><td>۷۶۵,۰۰۰,۰۰۰</td></tr><tr><td>۳۱۰۰</td><td>سرمایه</td><td>—</td><td>۱,۲۰۰,۰۰۰,۰۰۰</td></tr><tr><td>۴۱۰۰</td><td>درآمد فروش</td><td>—</td><td>۸,۴۲۵,۰۰۰,۰۰۰</td></tr><tr><td>۵۱۰۰</td><td>بهای تمام‌شده و هزینه‌ها</td><td>۶,۷۷۰,۰۰۰,۰۰۰</td><td>—</td></tr></tbody><tfoot><tr style="background:#f4f8fa;font-weight:bold"><td colspan="2">جمع کل</td><td>۱۰,۳۹۰,۰۰۰,۰۰۰</td><td>۱۰,۳۹۰,۰۰۰,۰۰۰</td></tr></tfoot></table></div><p class="sub" style="margin-top:12px">نمونه نمایشی؛ ارقام برای نمایش توازن ساختگی تنظیم شده‌اند و از دفتر واقعی استخراج نشده‌اند.</p></div></section>
+
+<section class="page" id="balanceSheet"><div class="notice blue">ترازنامه کامل و رسمی در این نسخه هنوز به‌صورت خودکار بسته نمی‌شود. برای جلوگیری از نمایش عدد ساختگی، ارقام این صفحه را مبنای گزارش واقعی قرار ندهید؛ گزارش‌های دفتر و تراز آزمایشی از اسناد ثبت‌شده محاسبه می‌شوند.</div><div class="pagehead"><div><h1>ترازنامه</h1><p>صورت وضعیت مالی در تاریخ گزارش · معادله دارایی = بدهی + حقوق مالکانه</p></div><button class="btn secondary" onclick="window.print()">چاپ ترازنامه</button></div><div class="notice blue">ترازنامه رسمی باید از مانده‌های قطعی دفتر کل و پس از بستن حساب‌های موقت استخراج شود. اطلاعات زیر فقط نمونه رابط و ساختار گزارش است.</div><div class="split"><div class="panel"><div class="panelhead"><h3>دارایی‌ها</h3><span class="sub">ریال</span></div><table><tbody><tr><td><b>دارایی‌های جاری</b></td><td></td></tr><tr><td>صندوق و بانک</td><td>۲,۳۴۰,۰۰۰,۰۰۰</td></tr><tr><td>حساب‌ها و اسناد دریافتنی</td><td>۱,۲۸۰,۰۰۰,۰۰۰</td></tr><tr><td>موجودی مواد و کالا</td><td>۱,۹۸۰,۰۰۰,۰۰۰</td></tr><tr><td>پیش‌پرداخت‌ها</td><td>۱۲۰,۰۰۰,۰۰۰</td></tr><tr><td><b>جمع دارایی‌های جاری</b></td><td><b>۵,۷۲۰,۰۰۰,۰۰۰</b></td></tr><tr><td>دارایی‌های ثابت خالص</td><td>۱,۲۸۰,۰۰۰,۰۰۰</td></tr><tr style="background:#f5f8fa"><td><b>جمع کل دارایی‌ها</b></td><td><b>۷,۰۰۰,۰۰۰,۰۰۰</b></td></tr></tbody></table></div><div class="panel"><div class="panelhead"><h3>بدهی‌ها و حقوق مالکانه</h3><span class="sub">ریال</span></div><table><tbody><tr><td><b>بدهی‌های جاری</b></td><td></td></tr><tr><td>حساب‌ها و اسناد پرداختنی</td><td>۷۶۵,۰۰۰,۰۰۰</td></tr><tr><td>مالیات و عوارض پرداختنی</td><td>۱۳۵,۰۰۰,۰۰۰</td></tr><tr><td>سایر بدهی‌ها</td><td>۱۰۰,۰۰۰,۰۰۰</td></tr><tr><td><b>جمع بدهی‌ها</b></td><td><b>۱,۰۰۰,۰۰۰,۰۰۰</b></td></tr><tr><td>سرمایه و اندوخته</td><td>۴,۵۰۰,۰۰۰,۰۰۰</td></tr><tr><td>سود انباشته</td><td>۱,۵۰۰,۰۰۰,۰۰۰</td></tr><tr style="background:#f5f8fa"><td><b>جمع بدهی و حقوق مالکانه</b></td><td><b>۷,۰۰۰,۰۰۰,۰۰۰</b></td></tr></tbody></table></div></div></section>
+
+<section class="page" id="reports"><div class="pagehead"><div><h1>گزارش‌های مدیریتی</h1><p>تحلیل فروش، سود و زیان، بدهکاران، بستانکاران و گردش کالا</p></div><button class="btn secondary" onclick="window.print()">چاپ گزارش</button></div><div class="stats"><div class="stat"><div class="stat-top">فروش خالص</div><strong>۸,۴۲۵,۰۰۰,۰۰۰</strong><small>ریال</small></div><div class="stat"><div class="stat-top">بهای تمام‌شده</div><strong>۵,۱۲۰,۰۰۰,۰۰۰</strong><small>ریال</small></div><div class="stat"><div class="stat-top">سود ناخالص</div><strong class="up">۳,۳۰۵,۰۰۰,۰۰۰</strong><small>ریال</small></div><div class="stat"><div class="stat-top">هزینه‌های عملیاتی</div><strong>۸۱۵,۰۰۰,۰۰۰</strong><small>ریال</small></div></div><div class="cols"><div class="panel"><div class="panelhead"><h3>صورت سود و زیان خلاصه</h3></div><table><tbody><tr><td>فروش ناخالص</td><td>۸,۶۰۰,۰۰۰,۰۰۰</td></tr><tr><td>برگشت از فروش و تخفیفات</td><td>(۱۷۵,۰۰۰,۰۰۰)</td></tr><tr><td>فروش خالص</td><td><b>۸,۴۲۵,۰۰۰,۰۰۰</b></td></tr><tr><td>بهای تمام‌شده کالای فروش‌رفته</td><td>(۵,۱۲۰,۰۰۰,۰۰۰)</td></tr><tr><td>سود ناخالص</td><td><b>۳,۳۰۵,۰۰۰,۰۰۰</b></td></tr><tr><td>هزینه‌های عملیاتی</td><td>(۸۱۵,۰۰۰,۰۰۰)</td></tr><tr><td>سود عملیاتی</td><td class="balance"><b>۲,۴۹۰,۰۰۰,۰۰۰</b></td></tr></tbody></table></div><div class="panel"><div class="panelhead"><h3>گزارش‌های قابل تهیه در نسخه کامل</h3></div><div style="line-height:2.8;color:#66768b;font-size:11px">✓ سود و زیان دوره‌ای و مقایسه‌ای<br>✓ گردش و مانده اشخاص<br>✓ دفتر روزنامه، کل و معین<br>✓ کاردکس و ارزش ریالی موجودی<br>✓ سررسید چک‌های دریافتی و پرداختی<br>✓ گردش صندوق و بانک و مغایرت بانکی<br>✓ تراز آزمایشی، ترازنامه و صورت جریان وجوه نقد</div></div></div></section>
+<div class="footer">حسابداری مهندس زهرا غواصی · پیش‌نمایش رابط کاربری حرفه‌ای · کلیه داده‌ها ساختگی‌اند و این فایل جایگزین سیستم حسابداری عملیاتی یا دفاتر قانونی نیست.</div>
+</div></main></div>
+
+<div class="modalback" id="modal"><div class="modal"><div class="modalhead"><h3 id="modalTitle">فرم ثبت</h3><button class="x" onclick="closeModal()">✕</button></div><div id="modalBody"></div></div></div>
+<script>
+const pageNames={dashboard:'داشبورد مدیریتی',sales:'فاکتورهای فروش',purchases:'فاکتورهای خرید',inventory:'انبار و موجودی',parties:'اشخاص و طرف‌حساب‌ها',cash:'صندوق و تنخواه',banks:'حساب‌های بانکی',checks:'مدیریت چک‌ها',receipts:'دریافت و پرداخت',journal:'اسناد حسابداری',ledger:'دفتر کل و معین',balances:'تراز آزمایشی',balanceSheet:'ترازنامه',reports:'گزارش‌های مدیریتی',settings:'تنظیمات سامانه'};
+function go(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('show',p.id===id));document.querySelectorAll('.nav button[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===id));document.getElementById('crumb').textContent=pageNames[id]||id;window.scrollTo(0,0)}
+document.getElementById('nav').addEventListener('click',e=>{let b=e.target.closest('button[data-page]');if(b)go(b.dataset.page)});
+function filterRows(inp,id){let q=inp.value.toLowerCase();document.querySelectorAll('#'+id+' tbody tr').forEach(r=>r.style.display=r.innerText.toLowerCase().includes(q)?'':'none')}
+const forms={
+sale:{title:'ثبت فاکتور فروش',fields:[['تاریخ','date','۱۴۰۵/۰۹/۰۳'],['نام مشتری','text',''],['کد / نام کالا','text',''],['تعداد','number','1'],['مبلغ واحد (ریال)','number',''],['تخفیف (ریال)','number','0'],['روش تسویه','select','نقدی|بانکی|چک|اعتباری']]},
+purchase:{title:'ثبت فاکتور خرید',fields:[['تاریخ','date','۱۴۰۵/۰۹/۰۳'],['نام تأمین‌کننده','text',''],['کد / نام کالا','text',''],['تعداد','number','1'],['مبلغ واحد (ریال)','number',''],['هزینه جانبی (ریال)','number','0'],['روش پرداخت','select','نقدی|بانکی|چک|اعتباری'],['مبلغ پرداختی (ریال)','number','0']]},
+product:{title:'تعریف کالای جدید',fields:[['کد کالا','text',''],['نام کالا','text',''],['بارکد','text',''],['واحد سنجش','text','عدد'],['حداقل موجودی','number','0'],['قیمت خرید پیش‌فرض (ریال)','number','0'],['موجودی اول دوره','number','0'],['قیمت فروش (ریال)','number','0']]},
+party:{title:'تعریف شخص / طرف حساب',fields:[['کد شخص','text',''],['نام شخص / شرکت','text',''],['شناسه ملی / کد ملی','text',''],['شماره تماس','tel',''],['نوع همکاری','select','مشتری|تأمین‌کننده|هر دو'],['مانده افتتاحیه (ریال)','number','0']]},
+check:{title:'ثبت چک',fields:[['نوع چک','select','دریافتی|پرداختی'],['شماره چک','text',''],['بانک','text',''],['صاحب حساب / ذی‌نفع','text',''],['تاریخ صدور','date','۱۴۰۵/۰۹/۰۳'],['تاریخ سررسید','date','۱۴۰۵/۰۹/۱۰'],['مبلغ (ریال)','number',''],['وضعیت','select','دریافت‌شده|در جریان وصول|نزد صندوق|وصول‌شده|برگشتی']]},
+bank:{title:'تعریف حساب بانکی',fields:[['نام بانک','text',''],['شعبه','text',''],['شماره حساب','text',''],['شماره شبا','text',''],['مانده افتتاحیه (ریال)','number','0']]},
+cash:{title:'ثبت گردش صندوق',fields:[['نوع عملیات','select','دریافت|پرداخت'],['تاریخ','date','۱۴۰۵/۰۹/۰۳'],['شرح','text',''],['طرف حساب','text',''],['مبلغ (ریال)','number',''],['سند مرتبط','text','']]},
+receipt:{title:'ثبت دریافت / پرداخت',fields:[['نوع عملیات','select','دریافت|پرداخت|انتقال'],['تاریخ','date','۱۴۰۵/۰۹/۰۳'],['طرف حساب','text',''],['روش','select','صندوق|بانک|چک'],['مبلغ (ریال)','number',''],['شرح','text','']]},
+journal:{title:'ثبت سند حسابداری',fields:[['تاریخ سند','date','۱۴۰۵/۰۹/۰۳'],['شرح سند','text',''],['حساب بدهکار','text','مثلاً صندوق'],['مبلغ بدهکار (ریال)','number',''],['حساب بستانکار','text','مثلاً درآمد فروش'],['مبلغ بستانکار (ریال)','number','']]}
+};
+function openForm(type){let f=forms[type];if(!f)return;document.getElementById('modalTitle').textContent=f.title;let html='<form id="entryForm" onsubmit="submitForm(event,\''+type+'\')"><div class="formgrid">';f.fields.forEach((x,i)=>{let [label,t,val]=x;html+='<div class="field"><label>'+label+'</label>';if(t==='select'){html+='<select name="f'+i+'" required>'+val.split('|').map(o=>'<option>'+o+'</option>').join('')+'</select>'}else if(t==='date'){html+='<input name="f'+i+'" type="text" inputmode="numeric" placeholder="۱۴۰۵/۰۹/۰۳" value="'+val+'" required>'}else{html+='<input name="f'+i+'" type="'+t+'" value="'+val+'" required>'}html+='</div>'});html+='</div><div class="form-actions"><button class="btn" type="submit">ثبت اطلاعات در پیش‌نمایش</button><button class="btn secondary" type="button" onclick="closeModal()">انصراف</button></div></form>';document.getElementById('modalBody').innerHTML=html;document.getElementById('modal').classList.add('open')}
+function closeModal(){document.getElementById('modal').classList.remove('open')}
+function submitForm(e,type){e.preventDefault();let fd=new FormData(e.target),vals=[...fd.values()].map(String);if(type==='journal'){let d=Number(vals[3]),c=Number(vals[5]);if(d!==c){alert('سند تراز نیست؛ مبلغ بدهکار و بستانکار باید برابر باشد.');return}let tr=document.createElement('tr');let no='JV-'+String(Date.now()).slice(-5);[no,vals[0],vals[1],d.toLocaleString('en-US'),c.toLocaleString('en-US')].forEach(v=>{let td=document.createElement('td');td.textContent=v;tr.appendChild(td)});let status=document.createElement('td');status.innerHTML='<span class="tag warn">پیش‌نویس</span>';tr.appendChild(status);let op=document.createElement('td');op.textContent='ثبت محلی';tr.appendChild(op);document.getElementById('journalRows').prepend(tr)}else if(type==='product'){let tr=document.createElement('tr');[vals[0],vals[1],vals[2],vals[3],'۰',vals[4],vals[5], 'تعریف‌شده'].forEach(v=>{let td=document.createElement('td');td.textContent=v;tr.appendChild(td)});document.getElementById('stockRows').prepend(tr);document.getElementById('skuCount').textContent=Number(document.getElementById('skuCount').textContent||128)+1}else if(type==='check'){let tr=document.createElement('tr');[vals[0],vals[1],vals[2],vals[3],vals[5],Number(vals[6]).toLocaleString('en-US'),vals[7]].forEach((v,i)=>{let td=document.createElement('td');td.textContent=v;tr.appendChild(td)});document.querySelector('#checkTable tbody').prepend(tr)}else{alert('اطلاعات فرم در این پیش‌نمایش دریافت شد. اتصال عملیاتی و ذخیره دائمی در نسخه نهایی پیاده‌سازی می‌شود.')}closeModal();alert('ثبت نمایشی انجام شد. این پیش‌نمایش پایگاه داده عملیاتی ندارد.')}
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+
+function faNum(n){return Math.round(Number(n)||0).toLocaleString('fa-IR')}
+function addInvoiceLine(){let tr=document.createElement('tr');tr.innerHTML='<td><input class="control inv-desc" placeholder="شرح کالا / خدمات" style="min-width:150px"></td><td><input class="control inv-qty" type="number" min="0" value="1" style="width:75px"></td><td><input class="control inv-unit" value="عدد" style="width:75px"></td><td><input class="control inv-price" type="number" min="0" value="0" style="width:130px"></td><td><input class="control inv-discount" type="number" min="0" value="0" style="width:110px"></td><td class="inv-total">۰</td><td><button class="btn danger small" onclick="removeInvoiceLine(this)">×</button></td>';document.querySelector('#invoiceLines tbody').appendChild(tr);tr.querySelectorAll('input').forEach(i=>i.addEventListener('input',calcInvoice));calcInvoice()}
+function removeInvoiceLine(btn){if(document.querySelectorAll('#invoiceLines tbody tr').length>1){btn.closest('tr').remove();calcInvoice()}}
+function invoiceData(){let lines=[...document.querySelectorAll('#invoiceLines tbody tr')].map(tr=>{let q=Number(tr.querySelector('.inv-qty').value)||0,p=Number(tr.querySelector('.inv-price').value)||0,d=Number(tr.querySelector('.inv-discount').value)||0;return{desc:tr.querySelector('.inv-desc').value||'—',qty:q,unit:tr.querySelector('.inv-unit').value||'عدد',price:p,discount:d,total:Math.max(0,q*p-d)}});let gross=lines.reduce((a,x)=>a+x.qty*x.price,0),discount=lines.reduce((a,x)=>a+x.discount,0),base=Math.max(0,gross-discount),tax=base*((Number(document.getElementById('invTax').value)||Number(db?.settings?.tax)||0))/100,total=base+tax,paid=Math.min(total,Number(document.getElementById('invPaid').value)||0);return{customer:document.getElementById('invCustomer').value||'مشتری گرامی',phone:document.getElementById('invPhone').value,date:document.getElementById('invDate').value,number:document.getElementById('invNumber').value,id:document.getElementById('invId').value,note:document.getElementById('invNote').value,method:document.getElementById('invMethod').value,lines,gross,discount,tax,total,paid,remaining:Math.max(0,total-paid)}}
+function calcInvoice(){let d=invoiceData();document.querySelectorAll('#invoiceLines tbody tr').forEach((tr,i)=>tr.querySelector('.inv-total').textContent=faNum(d.lines[i].total));document.getElementById('invGross').textContent=faNum(d.gross);document.getElementById('invDiscountTotal').textContent=faNum(d.discount);document.getElementById('invTaxAmount').textContent=faNum(d.tax);document.getElementById('invFinal').textContent=faNum(d.total)+' ریال';document.getElementById('invRemaining').textContent=faNum(d.remaining)+' ریال'}
+function invoiceHtml(d){return `<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><title>فاکتور ${esc(d.number)}</title><style>body{font:14px Tahoma,Arial;color:#18283b;margin:28px}h1{font-size:24px;color:#10243a}.head{display:flex;justify-content:space-between;border-bottom:3px solid #139d8d;padding-bottom:15px}.muted{color:#65758a;font-size:12px}.box{border:1px solid #dbe3ec;border-radius:10px;padding:14px;margin:16px 0}table{width:100%;border-collapse:collapse;margin-top:15px}th,td{border:1px solid #dbe3ec;padding:10px;text-align:right;font-size:12px}th{background:#edf4f7}.sum{width:340px;margin-right:auto;margin-top:18px}.sum p{display:flex;justify-content:space-between}.grand{font-size:17px;font-weight:bold;color:#078b7a;border-top:2px solid #dbe3ec;padding-top:10px}.sign{display:flex;justify-content:space-between;margin-top:60px}.note{margin-top:22px;color:#65758a;font-size:12px}
+.page#balanceSheet .split{display:none}.nav{display:flex;flex-direction:column;align-items:stretch}
+.nav button{width:100%;min-height:40px;justify-content:flex-start}
+@media(max-width:900px){.sidebar{width:205px}.main{margin-right:205px;width:calc(100% - 205px)}.content{padding:18px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.sidebar{width:72px;padding:12px 7px}.brand strong,.brand small,.group-label,.nav button:not(.active){font-size:0}.brand{padding:4px 3px 14px}.brandmark{width:42px}.nav button{justify-content:center;padding:12px 4px}.nav .ni{font-size:18px}.nav button.active{font-size:0}.nav button.active .ni{font-size:18px}.side-bottom{display:none}.main{margin-right:72px;width:calc(100% - 72px)}.topbar{padding:0 12px}.content{padding:12px}.stats{grid-template-columns:1fr 1fr}.pagehead{align-items:flex-start;flex-direction:column}}
+</style><div class="head"><div><h1>فاکتور فروش</h1><div class="muted">صورتحساب فروش کالا و خدمات</div></div><div><b>${esc(db?.settings?.company||'حسابداری مهندس زهرا غواصی')}</b><p>شماره: ${esc(d.number)}</p><p>تاریخ: ${esc(d.date)}</p></div></div><div class="box"><b>مشخصات خریدار</b><p>نام: ${esc(d.customer)}</p><p>تلفن: ${esc(d.phone||'—')}　 شناسه: ${esc(d.id||'—')}</p></div><table><thead><tr><th>ردیف</th><th>شرح</th><th>تعداد</th><th>واحد</th><th>قیمت واحد</th><th>تخفیف</th><th>مبلغ کل</th></tr></thead><tbody>${d.lines.map((x,i)=>`<tr><td>${i+1}</td><td>${esc(x.desc)}</td><td>${faNum(x.qty)}</td><td>${esc(x.unit)}</td><td>${faNum(x.price)}</td><td>${faNum(x.discount)}</td><td>${faNum(x.total)}</td></tr>`).join('')}</tbody></table><div class="sum"><p><span>جمع ناخالص</span><b>${faNum(d.gross)}</b></p><p><span>تخفیف</span><b>${faNum(d.discount)}</b></p><p><span>مالیات و عوارض</span><b>${faNum(d.tax)}</b></p><p class="grand"><span>مبلغ نهایی (ریال)</span><b>${faNum(d.total)}</b></p><p><span>دریافتی</span><b>${faNum(d.paid)}</b></p><p><span>مانده</span><b>${faNum(d.remaining)}</b></p></div><p>روش تسویه: ${esc(d.method)}</p><div class="note">${esc(d.note||'')}</div><div class="sign"><span>مهر و امضای فروشنده</span><span>امضای خریدار</span></div></html>`}
+function esc(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function printInvoice(){let d=invoiceData(),w=window.open('','_blank');if(!w){alert('پنجره چاپ مسدود شده است؛ اجازه بازشدن پنجره را فعال کنید.');return}w.document.write(invoiceHtml(d));w.document.close();w.focus();setTimeout(()=>w.print(),350)}
+function saveInvoicePreview(){let d=invoiceData();if(!d.customer||!d.lines.some(x=>x.desc&&x.total>0)){alert('نام مشتری و حداقل یک قلم با مبلغ معتبر وارد کنید.');return}let tr=document.createElement('tr');[d.number,d.date,d.customer,faNum(d.total),faNum(d.paid),faNum(d.remaining),d.remaining===0?'<span class="tag">تسویه‌شده</span>':'<span class="tag warn">باز</span>'].forEach((v,i)=>{let td=document.createElement('td');if(i===6)td.innerHTML=v;else td.textContent=v;tr.appendChild(td)});let op=document.createElement('td');op.textContent='پیش‌نمایش';tr.appendChild(op);document.querySelector('#salesTable tbody').prepend(tr);alert('فاکتور به فهرست همین پیش‌نمایش اضافه شد. برای نگهداری دائمی باید نسخه متصل به پایگاه داده ساخته شود.')}
+function drawInvoiceCanvas(d){let c=document.createElement('canvas'),ctx=c.getContext('2d');c.width=1400;c.height=Math.max(1500,780+d.lines.length*75);ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);ctx.fillStyle='#10243a';ctx.fillRect(0,0,c.width,190);ctx.fillStyle='#42d2bf';ctx.font='bold 54px Tahoma';ctx.textAlign='right';ctx.fillText('فاکتور فروش',1300,85);ctx.fillStyle='#e8f0fa';ctx.font='25px Tahoma';ctx.fillText('حسابداری مهندس زهرا غواصی',1300,140);ctx.fillStyle='#fff';ctx.textAlign='left';ctx.font='24px Tahoma';ctx.fillText('شماره: '+d.number,90,85);ctx.fillText('تاریخ: '+d.date,90,135);ctx.fillStyle='#25384e';ctx.textAlign='right';ctx.font='bold 30px Tahoma';ctx.fillText('مشخصات خریدار',1300,260);ctx.font='25px Tahoma';ctx.fillText('نام: '+d.customer,1300,315);ctx.fillText('تلفن: '+(d.phone||'—'),1300,365);let y=445;ctx.fillStyle='#eaf1f6';ctx.fillRect(70,y,1260,65);ctx.fillStyle='#20364e';ctx.font='bold 22px Tahoma';ctx.textAlign='right';['مبلغ کل','تخفیف','قیمت واحد','تعداد','شرح','ردیف'].forEach((t,i)=>ctx.fillText(t,1290-i*205,y+42));y+=65;d.lines.forEach((x,i)=>{ctx.fillStyle=i%2?'#f7fafc':'#fff';ctx.fillRect(70,y,1260,68);ctx.strokeStyle='#dbe4ec';ctx.strokeRect(70,y,1260,68);ctx.fillStyle='#20364e';ctx.font='21px Tahoma';[faNum(x.total),faNum(x.discount),faNum(x.price),faNum(x.qty),x.desc,String(i+1)].forEach((t,j)=>ctx.fillText(t,1290-j*205,y+43));y+=68});y+=45;ctx.fillStyle='#10243a';ctx.font='bold 27px Tahoma';ctx.fillText('جمع ناخالص: '+faNum(d.gross)+' ریال',1290,y);y+=55;ctx.fillText('تخفیف: '+faNum(d.discount)+' ریال',1290,y);y+=55;ctx.fillText('مالیات و عوارض: '+faNum(d.tax)+' ریال',1290,y);y+=75;ctx.fillStyle='#087f72';ctx.font='bold 36px Tahoma';ctx.fillText('مبلغ نهایی: '+faNum(d.total)+' ریال',1290,y);y+=65;ctx.fillStyle='#20364e';ctx.font='25px Tahoma';ctx.fillText('دریافتی: '+faNum(d.paid)+'　 |　 مانده: '+faNum(d.remaining),1290,y);y+=80;ctx.fillStyle='#718096';ctx.font='20px Tahoma';ctx.fillText('روش تسویه: '+d.method,1290,y);ctx.fillText('مهر و امضای فروشنده',280,c.height-80);ctx.fillText('امضای خریدار',1250,c.height-80);return c}
+async function downloadInvoiceImage(){let d=invoiceData(),c=drawInvoiceCanvas(d);let a=document.createElement('a');a.download='factor-'+(d.number||'invoice')+'.png';a.href=c.toDataURL('image/png');a.click()}
+async function shareInvoiceImage(){let d=invoiceData(),c=drawInvoiceCanvas(d);c.toBlob(async blob=>{let file=new File([blob],'factor-'+(d.number||'invoice')+'.png',{type:'image/png'});if(navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({title:'فاکتور فروش '+d.number,files:[file]})}catch(e){}}else{downloadInvoiceImage();alert('اشتراک‌گذاری مستقیم در این مرورگر پشتیبانی نمی‌شود؛ تصویر دانلود شد و می‌توانید آن را در پیام‌رسان ارسال کنید.')}},'image/png')}
+document.getElementById('invCustomer').addEventListener('change',e=>{let p=partyByName(e.target.value);if(p){document.getElementById('invPhone').value=p.phone||'';document.getElementById('invId').value=p.national||''}});
+document.addEventListener('input',e=>{if(e.target.closest('#invoiceLines'))calcInvoice()});
+
+
+/* لایه عملیاتی محلی: داده‌های ثبت‌شده توسط کاربر */
+const DBKEY='hesabdar_plus_local_v2';
+const emptyDB=()=>({products:[],parties:[],banks:[],sales:[],purchases:[],checks:[],receipts:[],cash:[],journal:[],ledger:[],settings:{company:'حسابداری مهندس زهرا غواصی',subtitle:'سامانه یکپارچه مالی و بازرگانی',phone:'',national:'',city:'',address:'',currency:'ریال',tax:0,prefix:'SL',nextInvoice:1,period:'۱۴۰۵',allowNegative:false},next:{product:1001,party:100,invoice:1,receipt:1,journal:1}});
+let db;
+try{db=JSON.parse(localStorage.getItem(DBKEY)||'null')||emptyDB()}catch(e){db=emptyDB()}
+function persist(){localStorage.setItem(DBKEY,JSON.stringify(db));refreshAll()}
+function nval(v){return Math.max(0,Number(String(v??'').replace(/[,\u066C\u066B]/g,'').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)))||0)}
+function td(tr,v){let c=document.createElement('td');c.textContent=v??'—';tr.appendChild(c);return c}
+function row(tableId,vals){let tb=document.querySelector('#'+tableId+' tbody');if(!tb)return;let tr=document.createElement('tr');vals.forEach(v=>td(tr,v));tb.appendChild(tr)}
+function clearTbody(id){let x=document.querySelector('#'+id+' tbody');if(x)x.innerHTML=''}
+function fmt(v){return faNum(v)}
+function dateNow(){return new Date().toLocaleDateString('fa-IR')}
+function productByKey(k){let q=String(k||'').trim().toLowerCase();return db.products.find(p=>p.code.toLowerCase()===q||p.name.toLowerCase()===q||p.barcode.toLowerCase()===q)}
+function partyByName(k){return db.parties.find(p=>p.name.trim().toLowerCase()===String(k||'').trim().toLowerCase())}
+function updateDatalist(){let dl=document.getElementById('productOptions');if(dl)dl.innerHTML=db.products.map(p=>'<option value="'+esc(p.code)+'">'+esc(p.name)+' · موجودی '+fmt(p.stock)+'</option><option value="'+esc(p.name)+'">'+esc(p.code)+' · '+fmt(p.stock)+'</option>').join('');let pl=document.getElementById('partyOptions');if(pl)pl.innerHTML=db.parties.map(p=>'<option value="'+esc(p.name)+'">'+esc(p.phone||'')+'</option>').join('')}
+function renderProducts(){clearTbody('stockTable');db.products.forEach(p=>row('stockTable',[p.code,p.name,p.barcode,p.unit,fmt(p.stock),fmt(p.min),fmt(p.cost),p.stock<=p.min?'نیازمند سفارش':'موجود']))}
+function renderParties(){clearTbody('partyTable');db.parties.forEach(p=>row('partyTable',[p.code,p.name,p.national,p.phone,p.type,fmt(p.balance),p.balance>0?'بدهکار':p.balance<0?'بستانکار':'تسویه']))}
+function renderSales(){clearTbody('salesTable');db.sales.forEach(x=>row('salesTable',[x.number,x.date,x.customer,fmt(x.total),fmt(x.paid),fmt(x.remaining),x.remaining?'باز':'تسویه‌شده','ثبت‌شده']))}
+function renderPurchases(){clearTbody('purchaseTable');db.purchases.forEach(x=>row('purchaseTable',[x.number,x.date,x.supplier,fmt(x.total),fmt(x.paid),fmt(x.remaining),x.remaining?'بدهی باز':'تسویه‌شده']))}
+function renderChecks(){clearTbody('checkTable');db.checks.forEach(x=>row('checkTable',[x.kind,x.number,x.bank,x.owner,x.due,fmt(x.amount),x.status]))}
+function renderReceipts(){clearTbody('receiptTable');db.receipts.forEach(x=>row('receiptTable',[x.number,x.date,x.kind,x.party,x.method,fmt(x.amount),x.desc]))}
+function renderCash(){clearTbody('cashTable');let bal=0;[...db.receipts].slice().reverse().filter(x=>x.method==='صندوق').forEach(x=>{bal+=x.kind==='دریافت'?x.amount:-x.amount;row('cashTable',[x.date,x.number,x.desc, x.kind==='دریافت'?fmt(x.amount):'—',x.kind==='پرداخت'?fmt(x.amount):'—',fmt(bal)])})}
+function renderJournal(){clearTbody('journalTable');db.journal.forEach(x=>row('journalTable',[x.number,x.date,x.desc,fmt(x.amount),fmt(x.amount),'قطعی','ثبت محلی']))}
+function accountBalances(){
+ let a={};db.journal.forEach(x=>{a[x.debitAccount]=a[x.debitAccount]||{d:0,c:0};a[x.creditAccount]=a[x.creditAccount]||{d:0,c:0};a[x.debitAccount].d+=x.amount;a[x.creditAccount].c+=x.amount});return a
+}
+function renderLedgers(){
+ let bal=accountBalances(),body=document.querySelector('#ledgerTable tbody');if(body){body.innerHTML='';Object.keys(bal).sort().forEach(k=>{let x=bal[k],net=x.d-x.c;row('ledgerTable',[k,fmt(x.d),fmt(x.c),fmt(Math.abs(net)),net>=0?'بدهکار':'بستانکار'])})}
+ let tb=document.querySelector('#balancesTable tbody');if(tb){tb.innerHTML='';Object.keys(bal).sort().forEach((k,i)=>{let x=bal[k],net=x.d-x.c;row('balancesTable',[String(1000+i),k,fmt(Math.max(0,net)),fmt(Math.max(0,-net))])})}
+ let sumD=Object.values(bal).reduce((a,x)=>a+x.d,0),sumC=Object.values(bal).reduce((a,x)=>a+x.c,0);
+ let foot=document.querySelector('#balancesTable tfoot');if(foot)foot.innerHTML='<tr><td colspan="2">جمع کل</td><td>'+fmt(sumD)+'</td><td>'+fmt(sumC)+'</td></tr>';
+}
+function renderBanks(){let sec=document.querySelector('#banks .tablewrap tbody');if(sec){sec.innerHTML='';db.banks.forEach(b=>row('banks .tablewrap table',[b.name,b.branch,b.account,b.iban,fmt(b.balance),'فعال']))}}
+
+function renderReports(){
+ let sales=db.sales.reduce((a,x)=>a+x.total,0),cost=db.sales.reduce((a,x)=>a+(x.cost||0),0),gross=sales-cost;
+ let expenses=db.journal.filter(x=>String(x.debitAccount||'').includes('هزینه')).reduce((a,x)=>a+x.amount,0);
+ let stats=document.querySelectorAll('#reports .stats .stat strong');
+ [sales,cost,gross,gross-expenses].forEach((v,i)=>{if(stats[i])stats[i].textContent=fmt(v)});
+ let cells=document.querySelectorAll('#reports .cols .panel:first-child table td:last-child');
+ let vals=[sales,sales,sales,cost,gross,expenses,gross-expenses];
+ vals.forEach((v,i)=>{if(cells[i])cells[i].textContent=fmt(v)});
+}
+
+function refreshAll(){
+ renderProducts();renderParties();renderSales();renderPurchases();renderChecks();renderReceipts();renderCash();renderJournal();renderBanks();renderLedgers();renderReports();updateDatalist();
+ let sku=document.getElementById('skuCount');if(sku)sku.textContent=fmt(db.products.length);
+ let stat=document.querySelector('#inventory .stats .stat:nth-child(2) strong');if(stat)stat.textContent=fmt(db.products.reduce((a,p)=>a+p.stock*p.cost,0));
+ let totalCash=db.receipts.filter(x=>x.method==='صندوق'&&x.kind==='دریافت').reduce((a,x)=>a+x.amount,0)-db.receipts.filter(x=>x.method==='صندوق'&&x.kind==='پرداخت').reduce((a,x)=>a+x.amount,0);
+ let cstat=document.querySelector('#cash .stats .stat strong');if(cstat)cstat.textContent=fmt(totalCash);
+ let salesTotal=db.sales.reduce((a,x)=>a+x.total,0),receivable=db.sales.reduce((a,x)=>a+x.remaining,0);
+ let dStats=document.querySelectorAll('#dashboard .stats .stat strong');if(dStats.length>=4){dStats[0].textContent=fmt(salesTotal);dStats[1].textContent=fmt(receivable);dStats[2].textContent=fmt(db.products.reduce((a,p)=>a+p.stock*p.cost,0));dStats[3].textContent=fmt(db.journal.length)}
+}
+function addPosting(desc,debit,credit,amount,date){
+ if(!amount)return;
+ let no='JV-'+String(db.next.journal++).padStart(5,'0');
+ db.journal.unshift({number:no,date,desc,debitAccount:debit,creditAccount:credit,amount});
+}
+function addInvoiceLine(){
+ let tr=document.createElement('tr');
+ tr.innerHTML='<td><input class="control inv-desc" list="productOptions" placeholder="کد یا نام کالای ثبت‌شده" style="min-width:180px"></td><td><input class="control inv-qty" type="number" min="0.001" step="any" value="1" style="width:75px"></td><td><input class="control inv-unit" value="عدد" style="width:75px" readonly></td><td><input class="control inv-price" type="number" min="0" value="0" style="width:130px"></td><td><input class="control inv-discount" type="number" min="0" value="0" style="width:110px"></td><td class="inv-total">۰</td><td><button class="btn danger small" onclick="removeInvoiceLine(this)">×</button></td>';
+ document.querySelector('#invoiceLines tbody').appendChild(tr);
+ tr.querySelectorAll('input').forEach(i=>i.addEventListener('input',()=>{if(i.classList.contains('inv-desc')){let p=productByKey(i.value);if(p){tr.querySelector('.inv-unit').value=p.unit;tr.querySelector('.inv-price').value=p.price||p.cost}}calcInvoice()}));
+ calcInvoice()
+}
+function saveInvoicePreview(){
+ let d=invoiceData();
+ if(!d.customer||!d.lines.length||d.lines.some(x=>!productByKey(x.desc)||x.qty<=0||x.price<=0)){alert('مشتری معتبر، کالای ثبت‌شده، تعداد و قیمت معتبر برای تمام ردیف‌ها لازم است. ابتدا کالا و طرف حساب را ثبت کنید.');return}
+ if(db.sales.some(x=>x.number===d.number)){alert('شماره فاکتور تکراری است.');return}
+ let party=partyByName(d.customer);
+ if(!party){if(!confirm('این مشتری در دفتر اشخاص وجود ندارد. آیا به‌عنوان مشتری جدید ثبت شود؟'))return;party={code:String(db.next.party++),name:d.customer,national:d.id,phone:d.phone,type:'مشتری',balance:0};db.parties.push(party)}
+ let cost=0;
+ for(let line of d.lines){let p=productByKey(line.desc);if(p.stock<line.qty){alert('موجودی کالای '+p.name+' کافی نیست. موجودی: '+fmt(p.stock));return}cost+=line.qty*p.cost}
+ for(let line of d.lines){let p=productByKey(line.desc);p.stock-=line.qty}
+ let paid=Math.min(d.paid,d.total),remaining=d.total-paid;
+ let sale={number:d.number||'SL-'+String(db.next.invoice++).padStart(5,'0'),date:d.date||dateNow(),customer:party.name,total:d.total,paid,remaining,lines:d.lines,note:d.note,cost};
+ db.sales.unshift(sale);party.balance+=remaining;
+ if(paid){let method=['نقدی'].includes(d.method)?'صندوق':['کارتخوان','واریز بانکی'].includes(d.method)?'بانک':d.method==='چک'?'چک':'حساب دریافتنی';db.receipts.unshift({number:'RC-'+String(db.next.receipt++).padStart(5,'0'),date:sale.date,kind:'دریافت',party:party.name,method,amount:paid,desc:'دریافت بابت فاکتور '+sale.number});addPosting('دریافت بابت '+sale.number,method==='صندوق'?'صندوق':method==='بانک'?'بانک':method==='چک'?'اسناد دریافتنی':'حساب دریافتنی','حساب دریافتنی',paid,sale.date)}
+ addPosting('صدور فاکتور فروش '+sale.number,'حساب دریافتنی','فروش',d.total,sale.date);
+ if(cost)addPosting('بهای تمام‌شده فروش '+sale.number,'بهای تمام‌شده','موجودی کالا',cost,sale.date);
+ persist();db.next.invoice++;document.getElementById('invNumber').value='SL-'+String(db.next.invoice).padStart(5,'0');document.getElementById('invCustomer').value='';document.getElementById('invPhone').value='';document.getElementById('invId').value='';alert('فاکتور ثبت شد؛ موجودی کالا، مانده مشتری، دریافت و اسناد حسابداری به‌روزرسانی شد.')
+}
+function submitForm(e,type){
+ e.preventDefault();let vals=[...new FormData(e.target).values()].map(String);
+ if(type==='product'){
+  let p={code:vals[0].trim(),name:vals[1].trim(),barcode:vals[2].trim(),unit:vals[3]||'عدد',min:nval(vals[4]),cost:nval(vals[5]),stock:nval(vals[6]),price:nval(vals[7])};
+  if(!p.code||!p.name||db.products.some(x=>x.code===p.code||x.name===p.name)){alert('کد و نام کالا الزامی و باید یکتا باشد.');return}
+  db.products.push(p);if(p.stock*p.cost)addPosting('موجودی افتتاحیه کالا '+p.name,'موجودی کالا','سرمایه',p.stock*p.cost,dateNow());persist();closeModal();alert('کالا ثبت شد و در فاکتور فروش قابل انتخاب است.');return
+ }
+ if(type==='party'){
+  let p={code:vals[0]||String(db.next.party++),name:vals[1].trim(),national:vals[2],phone:vals[3],type:vals[4],balance:nval(vals[5])};
+  if(!p.name||db.parties.some(x=>x.name===p.name)){alert('نام شخص الزامی و نباید تکراری باشد.');return}
+  db.parties.push(p);if(p.balance){if(p.type==='تأمین‌کننده')addPosting('مانده افتتاحیه '+p.name,'سرمایه','حساب پرداختنی',p.balance,dateNow());else addPosting('مانده افتتاحیه '+p.name,'حساب دریافتنی','سرمایه',p.balance,dateNow())}persist();closeModal();return
+ }
+ if(type==='bank'){
+  let opening=nval(vals[4]);db.banks.push({name:vals[0],branch:vals[1],account:vals[2],iban:vals[3],balance:opening});if(opening)addPosting('مانده افتتاحیه بانک '+vals[0],'بانک '+vals[0],'سرمایه',opening,dateNow());persist();closeModal();return
+ }
+ if(type==='check'){
+  db.checks.unshift({kind:vals[0],number:vals[1],bank:vals[2],owner:vals[3],date:vals[4],due:vals[5],amount:nval(vals[6]),status:vals[7]});persist();closeModal();return
+ }
+ if(type==='purchase'){
+  let p=productByKey(vals[2]);if(!p){alert('کالا ابتدا باید در انبار تعریف شود.');return}
+  let qty=nval(vals[3]),amount=qty*nval(vals[4])+nval(vals[5]),paid=Math.min(nval(vals[7]),amount),supplier=vals[1];
+  let party=partyByName(supplier);if(!party){party={code:String(db.next.party++),name:supplier,national:'',phone:'',type:'تأمین‌کننده',balance:0};db.parties.push(party)}
+  p.stock+=qty;p.cost=nval(vals[4])||p.cost;
+  let number='PU-'+String(db.purchases.length+1).padStart(4,'0');
+  db.purchases.unshift({number,date:vals[0],supplier,total:amount,paid,remaining:amount});party.balance-=amount;
+  addPosting('ثبت فاکتور خرید '+number,'موجودی کالا','حساب پرداختنی',amount,vals[0]);persist();closeModal();alert('خرید ثبت و موجودی انبار و حساب تأمین‌کننده به‌روزرسانی شد.');return
+ }
+ if(type==='receipt'||type==='cash'){
+  let isCash=type==='cash',kind=isCash?vals[0]:vals[0],date=isCash?vals[1]:vals[1],party=isCash?vals[3]:vals[2],method=isCash?'صندوق':vals[3],amount=nval(isCash?vals[4]:vals[4]),desc=isCash?vals[2]:vals[5];
+  if(!amount){alert('مبلغ باید بیشتر از صفر باشد.');return}
+  let no=(kind==='دریافت'?'RC-':'PC-')+String(db.next.receipt++).padStart(5,'0');
+  db.receipts.unshift({number:no,date,kind,party,method,amount,desc});addPosting(desc||kind,kind==='دریافت'?(method==='صندوق'?'صندوق':'بانک'):'هزینه/حساب پرداختنی',kind==='دریافت'?'حساب دریافتنی':(method==='صندوق'?'صندوق':'بانک'),amount,date);
+  persist();closeModal();return
+ }
+ if(type==='journal'){
+  let debit=nval(vals[3]),credit=nval(vals[5]);if(!debit||debit!==credit){alert('سند تراز نیست؛ مبلغ بدهکار و بستانکار باید برابر و بیشتر از صفر باشد.');return}
+  addPosting(vals[1],vals[2],vals[4],debit,vals[0]);persist();closeModal();return
+ }
+ closeModal();alert('این نوع فرم در این نسخه فعال نشده است.')
+}
+function exportBackup(){let blob=new Blob([JSON.stringify(db,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='hesabdar-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click();URL.revokeObjectURL(a.href)}
+function importBackup(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!x.products||!x.sales||!x.journal)throw Error('invalid');db=x;persist();alert('بازیابی اطلاعات انجام شد.')}catch(err){alert('فایل پشتیبان معتبر نیست.')}};r.readAsText(f);e.target.value=''}
+function clearLocalData(){if(!confirm('تمام اطلاعات ثبت‌شده در این مرورگر پاک شود؟ پیشنهاد می‌شود ابتدا پشتیبان بگیرید.'))return;db=emptyDB();persist();alert('اطلاعات محلی پاک شد.')}
+db.settings=Object.assign({company:'حسابداری مهندس زهرا غواصی',subtitle:'سامانه یکپارچه مالی و بازرگانی',phone:'',national:'',city:'',address:'',currency:'ریال',tax:0,prefix:'SL',nextInvoice:1,period:'۱۴۰۵',allowNegative:false},db.settings||{});
+function initOperational(){
+ // پاک‌کردن ردیف‌های نمونه و شروع با دفتر خالی؛ داده واقعی فقط پس از ورود کاربر ایجاد می‌شود.
+ ['salesTable','purchaseTable','stockTable','partyTable','checkTable','receiptTable','journalTable'].forEach(clearTbody);
+ let bankBody=document.querySelector('#banks .tablewrap tbody');if(bankBody)bankBody.innerHTML='';
+ document.querySelectorAll('#dashboard .stats .stat strong').forEach(x=>x.textContent='۰');
+ document.querySelectorAll('#purchases .stats .stat strong,#cash .stats .stat strong,#banks .stats .stat strong,#checks .stats .stat strong,#receipts .stats .stat strong').forEach(x=>x.textContent='۰');
+ refreshAll();
+ let line=document.querySelector('#invoiceLines tbody');if(line){line.innerHTML='';addInvoiceLine()}
+}
+initOperational();
+
+
+/* تنظیمات و گردش‌های یکپارچه نسخه محلی */
+db.settings=Object.assign({company:'حسابداری مهندس زهرا غواصی',subtitle:'سامانه یکپارچه مالی و بازرگانی',phone:'',national:'',city:'',address:'',currency:'ریال',tax:0,prefix:'SL',nextInvoice:1,period:'۱۴۰۵',allowNegative:false},db.settings||{});
+function settingsToUI(){
+ const x=db.settings||{}, map={setCompany:'company',setSubtitle:'subtitle',setPhone:'phone',setNational:'national',setCity:'city',setAddress:'address',setCurrency:'currency',setTax:'tax',setPrefix:'prefix',setNextInvoice:'nextInvoice',setPeriod:'period',setNegative:'allowNegative'};
+ Object.entries(map).forEach(([id,k])=>{let el=document.getElementById(id);if(el)el.value=k==='allowNegative'?(x[k]?'yes':'no'):(x[k]??'')});
+}
+function saveSettings(){
+ const get=id=>document.getElementById(id)?.value??'';
+ db.settings={company:get('setCompany').trim()||'حسابداری مهندس زهرا غواصی',subtitle:get('setSubtitle').trim(),phone:get('setPhone').trim(),national:get('setNational').trim(),city:get('setCity').trim(),address:get('setAddress').trim(),currency:get('setCurrency')||'ریال',tax:Math.max(0,Math.min(100,nval(get('setTax')))),prefix:get('setPrefix').trim()||'SL',nextInvoice:Math.max(1,nval(get('setNextInvoice'))),period:get('setPeriod').trim(),allowNegative:get('setNegative')==='yes'};
+ document.title=db.settings.company;
+ document.querySelectorAll('.brand strong').forEach(el=>el.textContent=db.settings.company);
+ document.querySelectorAll('.brand small').forEach(el=>el.textContent=db.settings.subtitle);
+ document.querySelectorAll('.footer').forEach(el=>el.textContent=db.settings.company+' · اطلاعات ثبت‌شده در حافظه محلی همین مرورگر');
+ persist();document.querySelectorAll('.brand strong').forEach(el=>el.textContent=db.settings.company);document.querySelectorAll('.brand small').forEach(el=>el.textContent=db.settings.subtitle);alert('تنظیمات ذخیره شد.')
+}
+
+function setStats(pageId, values, labels=[]){
+ const cards=document.querySelectorAll('#'+pageId+' .stats .stat');
+ cards.forEach((card,i)=>{
+  const strong=card.querySelector('strong');if(strong&&values[i]!==undefined)strong.textContent=typeof values[i]==='number'?fmt(values[i]):String(values[i]);
+  const small=card.querySelector('small');if(small&&labels[i])small.textContent=labels[i];
+ });
+}
+function refreshAll(){
+ renderProducts();renderParties();renderSales();renderPurchases();renderChecks();renderReceipts();renderCash();renderJournal();renderBanks();renderLedgers();renderReports();updateDatalist();
+ const salesTotal=db.sales.reduce((a,x)=>a+(Number(x.total)||0),0);
+ const salesPaid=db.sales.reduce((a,x)=>a+(Number(x.paid)||0),0);
+ const receivable=db.sales.reduce((a,x)=>a+(Number(x.remaining)||0),0);
+ const purchaseTotal=db.purchases.reduce((a,x)=>a+(Number(x.total)||0),0);
+ const purchasePaid=db.purchases.reduce((a,x)=>a+(Number(x.paid)||0),0);
+ const payable=db.purchases.reduce((a,x)=>a+(Number(x.remaining)||0),0);
+ const stockValue=db.products.reduce((a,x)=>a+(Number(x.stock)||0)*(Number(x.cost)||0),0);
+ const lowStock=db.products.filter(x=>(Number(x.stock)||0)<=(Number(x.min)||0)).length;
+ const cashIn=db.receipts.filter(x=>x.method==='صندوق'&&x.kind==='دریافت').reduce((a,x)=>a+(Number(x.amount)||0),0);
+ const cashOut=db.receipts.filter(x=>x.method==='صندوق'&&x.kind==='پرداخت').reduce((a,x)=>a+(Number(x.amount)||0),0);
+ const cashNet=cashIn-cashOut;
+ const bankTotal=db.banks.reduce((a,x)=>a+(Number(x.balance)||0),0);
+ const checkIn=db.checks.filter(x=>x.kind==='دریافتی'&&!['وصول‌شده','برگشتی'].includes(x.status)).reduce((a,x)=>a+(Number(x.amount)||0),0);
+ const checkOut=db.checks.filter(x=>x.kind==='پرداختی'&&!['وصول‌شده','برگشتی'].includes(x.status)).reduce((a,x)=>a+(Number(x.amount)||0),0);
+ const returned=db.checks.filter(x=>x.status==='برگشتی').length;
+ const cogs=db.sales.reduce((a,x)=>a+(Number(x.cost)||0),0);
+ const gross=salesTotal-cogs,margin=salesTotal?gross/salesTotal*100:0;
+ let sku=document.getElementById('skuCount');if(sku)sku.textContent=fmt(db.products.length);
+ setStats('dashboard',[salesTotal,receivable,payable,cashNet+bankTotal, salesTotal?margin.toFixed(1)+'٪':'—','—','—',db.checks.length],
+  ['کل فروش ثبت‌شده','مانده فاکتورهای فروش','مانده فاکتورهای خرید','صندوق و بانک ثبت‌شده','بر اساس بهای تمام‌شده ثبت‌شده','با داده‌های فعلی قابل محاسبه نیست','با داده‌های فعلی قابل محاسبه نیست','تعداد چک‌های ثبت‌شده']);
+ setStats('sales',[salesTotal,salesPaid,db.sales.filter(x=>Number(x.remaining)>0).length,0],
+  ['کل فروش ثبت‌شده · '+db.settings.currency,'دریافت ثبت‌شده','فاکتور باز','مرجوعی در این نسخه ثبت نمی‌شود']);
+ setStats('purchases',[purchaseTotal,purchasePaid,payable,db.purchases.filter(x=>Number(x.remaining)>0).length],
+  ['کل خرید ثبت‌شده','پرداخت ثبت‌شده','مانده بدهی','فاکتور باز']);
+ setStats('inventory',[db.products.length,stockValue,lowStock,db.sales.length+db.purchases.length],
+  ['کالای تعریف‌شده','ارزش موجودی به بهای ثبت‌شده','نیازمند بررسی حداقل موجودی','تعداد فاکتورهای خرید و فروش']);
+ setStats('cash',[cashNet,0,cashIn,cashOut],
+  ['مانده گردش صندوق','تنخواه جداگانه تعریف نشده','جمع دریافت‌های صندوق','جمع پرداخت‌های صندوق']);
+ setStats('banks',[bankTotal,db.banks.length,0,0],
+  ['جمع مانده افتتاحیه و گردش ثبت‌شده','حساب بانکی تعریف‌شده','واریزی در انتظار در این نسخه رهگیری نمی‌شود','مغایرت بانکی هنوز ثبت نشده']);
+ setStats('checks',[checkIn,checkOut,db.checks.filter(x=>!['وصول‌شده','برگشتی'].includes(x.status)).length,returned],
+  ['چک دریافتی باز','چک پرداختی باز','چک باز ثبت‌شده','چک برگشتی']);
+ setStats('receipts',[cashIn+db.receipts.filter(x=>x.method!=='صندوق'&&x.kind==='دریافت').reduce((a,x)=>a+x.amount,0),
+  cashOut+db.receipts.filter(x=>x.method!=='صندوق'&&x.kind==='پرداخت').reduce((a,x)=>a+x.amount,0),receivable,payable],
+  ['جمع دریافت‌های ثبت‌شده','جمع پرداخت‌های ثبت‌شده','مانده فاکتورهای فروش','مانده فاکتورهای خرید']);
+ settingsToUI();
+ if(document.getElementById('invTax')&&!document.getElementById('invTax').value)document.getElementById('invTax').value=db.settings.tax||0;
+ if(document.getElementById('invNumber'))document.getElementById('invNumber').value=db.settings.prefix+'-'+String(db.settings.nextInvoice).padStart(5,'0');
+ const period=document.querySelector('.side-bottom');
+ if(period)period.innerHTML='<b>دوره مالی فعال</b><br>'+esc(db.settings.period||'۱۴۰۵')+' · '+esc(db.settings.currency||'ریال')+'<br><span style="color:#50cdbb">●</span> '+esc(db.settings.company||'حسابداری');
+}
+
+function saveInvoicePreview(){
+ let d=invoiceData(),validLines=d.lines.filter(x=>productByKey(x.desc)&&x.qty>0&&x.price>=0);
+ if(!d.customer||!validLines.length||validLines.length!==d.lines.length){alert('مشتری و کالاهای ثبت‌شده با تعداد معتبر را وارد کنید.');return}
+ if(!db.settings.allowNegative){for(const x of d.lines){let p=productByKey(x.desc);if(p.stock<x.qty){alert('موجودی '+p.name+' کافی نیست. موجودی: '+fmt(p.stock));return}}}
+ let party=partyByName(d.customer);
+ if(!party){if(!confirm('این مشتری در دفتر اشخاص نیست؛ به‌عنوان مشتری جدید ثبت شود؟'))return;party={code:String(db.next.party++),name:d.customer,national:d.id||'',phone:d.phone||'',type:'مشتری',balance:0};db.parties.push(party)}
+ let no=d.number||db.settings.prefix+'-'+String(db.settings.nextInvoice).padStart(5,'0');
+ if(db.sales.some(x=>x.number===no)){alert('شماره فاکتور تکراری است.');return}
+ let cost=0;
+ for(const x of d.lines){let p=productByKey(x.desc);cost+=p.cost*x.qty;p.stock-=x.qty}
+ let paid=Math.min(d.paid,d.total),remaining=d.total-paid;
+ let sale={number:no,date:d.date||dateNow(),customer:party.name,total:d.total,paid,remaining,lines:d.lines,note:d.note,cost};
+ db.sales.unshift(sale);party.balance+=remaining;
+ addPosting('صدور فاکتور فروش '+no,'حساب دریافتنی','فروش',d.total,sale.date);
+ if(cost)addPosting('بهای تمام‌شده فروش '+no,'بهای تمام‌شده','موجودی کالا',cost,sale.date);
+ if(paid){
+  let method=d.method==='نقدی'?'صندوق':(['بانکی','کارتخوان','واریز بانکی'].includes(d.method)?'بانک':d.method==='چک'?'اسناد دریافتنی':'حساب دریافتنی');
+  db.receipts.unshift({number:'RC-'+String(db.next.receipt++).padStart(5,'0'),date:sale.date,kind:'دریافت',party:party.name,method,amount:paid,desc:'دریافت بابت فاکتور '+no});
+  addPosting('دریافت بابت '+no,method,'حساب دریافتنی',paid,sale.date);if(method==='بانک')adjustBank(paid);
+ }
+ db.settings.nextInvoice=Math.max(db.settings.nextInvoice+1,nval(no.split('-').pop())+1);
+ persist();
+ let n=document.getElementById('invNumber');if(n)n.value=db.settings.prefix+'-'+String(db.settings.nextInvoice).padStart(5,'0');
+ let cust=document.getElementById('invCustomer');if(cust)cust.value='';
+ let phone=document.getElementById('invPhone');if(phone)phone.value='';
+ let id=document.getElementById('invId');if(id)id.value='';
+ alert('فاکتور ثبت شد؛ موجودی، حساب مشتری، دریافت و اسناد حسابداری به‌روزرسانی شدند.')
+}
+function submitForm(e,type){
+ e.preventDefault();let vals=[...new FormData(e.target).values()].map(String),date=vals[0]||dateNow();
+ if(type==='product'){
+  let p={code:vals[0].trim(),name:vals[1].trim(),barcode:vals[2].trim(),unit:vals[3]||'عدد',min:nval(vals[4]),cost:nval(vals[5]),stock:nval(vals[6]),price:nval(vals[7])};
+  if(!p.code||!p.name||db.products.some(x=>x.code===p.code||x.name===p.name)){alert('کد و نام کالا الزامی و باید یکتا باشد.');return}
+  db.products.push(p);if(p.stock*p.cost)addPosting('موجودی افتتاحیه کالا '+p.name,'موجودی کالا','سرمایه',p.stock*p.cost,dateNow());persist();closeModal();alert('کالا ثبت شد.');return;
+ }
+ if(type==='party'){
+  let p={code:vals[0]||String(db.next.party++),name:vals[1].trim(),national:vals[2],phone:vals[3],type:vals[4],balance:nval(vals[5])};
+  if(!p.name||db.parties.some(x=>x.name===p.name)){alert('نام شخص الزامی و نباید تکراری باشد.');return}
+  db.parties.push(p);if(p.balance)addPosting('مانده افتتاحیه '+p.name,p.type==='تأمین‌کننده'?'سرمایه':'حساب دریافتنی',p.type==='تأمین‌کننده'?'حساب پرداختنی':'سرمایه',p.balance,dateNow());persist();closeModal();return;
+ }
+ if(type==='bank'){
+  if(db.banks.some(b=>b.name===vals[0]&&b.account===vals[2])){alert('این حساب بانکی قبلاً ثبت شده است.');return}
+  let opening=nval(vals[4]);db.banks.push({name:vals[0],branch:vals[1],account:vals[2],iban:vals[3],balance:opening});if(opening)addPosting('مانده افتتاحیه بانک '+vals[0],'بانک '+vals[0],'سرمایه',opening,dateNow());persist();closeModal();return;
+ }
+ if(type==='check'){
+  let amount=nval(vals[6]);if(!amount||!vals[1]){alert('شماره چک و مبلغ الزامی است.');return}
+  if(db.checks.some(c=>c.number===vals[1])){alert('شماره چک تکراری است.');return}
+  db.checks.unshift({kind:vals[0],number:vals[1],bank:vals[2],owner:vals[3],date:vals[4],due:vals[5],amount,status:vals[7]});persist();closeModal();return;
+ }
+ if(type==='purchase'){
+  let p=productByKey(vals[2]),qty=nval(vals[3]),unitCost=nval(vals[4]),amount=qty*unitCost+nval(vals[5]),paid=Math.min(nval(vals[7]),amount),supplier=vals[1].trim();
+  if(!p||!qty||!supplier||!amount){alert('تأمین‌کننده، کالای ثبت‌شده، تعداد و مبلغ معتبر لازم است.');return}
+  let party=partyByName(supplier);if(!party){party={code:String(db.next.party++),name:supplier,national:'',phone:'',type:'تأمین‌کننده',balance:0};db.parties.push(party)}
+  p.stock+=qty;p.cost=unitCost||p.cost;
+  let number='PU-'+String(db.purchases.length+1).padStart(5,'0');
+  db.purchases.unshift({number,date:vals[0],supplier,total:amount,paid,remaining:amount-paid});
+  party.balance-=amount-paid;
+  addPosting('ثبت فاکتور خرید '+number,'موجودی کالا','حساب پرداختنی',amount,date);
+  if(paid){let credit=vals[6]==='نقدی'?'صندوق':vals[6]==='بانکی'?'بانک':'اسناد پرداختنی';addPosting('پرداخت بابت خرید '+number,'حساب پرداختنی',credit,paid,date);if(vals[6]==='بانکی')adjustBank(-paid);if(vals[6]==='نقدی')db.receipts.unshift({number:'PC-'+String(db.next.receipt++).padStart(5,'0'),date,kind:'پرداخت',party:supplier,method:'صندوق',amount:paid,desc:'پرداخت خرید '+number})}
+  persist();closeModal();alert('خرید ثبت شد؛ موجودی کالا و حساب تأمین‌کننده به‌روزرسانی شد.');return;
+ }
+ if(type==='receipt'||type==='cash'){
+  let isCash=type==='cash',kind=vals[0],partyName=isCash?vals[3]:vals[2],method=isCash?'صندوق':vals[3],amount=nval(vals[4]),desc=isCash?vals[2]:vals[5],dt=isCash?vals[1]:vals[1];
+  if(!amount||kind==='انتقال'&&method===''){alert('مبلغ و روش عملیات را کامل کنید.');return}
+  db.receipts.unshift({number:(kind==='دریافت'?'RC-':'PC-')+String(db.next.receipt++).padStart(5,'0'),date:dt,kind,party:partyName,method,amount,desc});
+  let party=partyByName(partyName);
+  if(party&&kind==='دریافت')party.balance-=amount;
+  if(party&&kind==='پرداخت')party.balance+=amount;
+  if(kind==='دریافت'){addPosting(desc||kind,method==='صندوق'?'صندوق':method==='بانک'?'بانک':'اسناد دریافتنی','حساب دریافتنی',amount,dt);if(method==='بانک')adjustBank(amount)}
+  else if(kind==='پرداخت'){addPosting(desc||kind,'حساب پرداختنی',method==='صندوق'?'صندوق':method==='بانک'?'بانک':'اسناد پرداختنی',amount,dt);if(method==='بانک')adjustBank(-amount)}
+  else addPosting(desc||'انتقال وجه','بانک مقصد','بانک مبدأ',amount,dt);
+  persist();closeModal();return;
+ }
+ if(type==='journal'){
+  let debit=nval(vals[3]),credit=nval(vals[5]);if(!debit||debit!==credit){alert('سند تراز نیست؛ مبلغ بدهکار و بستانکار باید برابر و بیشتر از صفر باشد.');return}
+  addPosting(vals[1],vals[2],vals[4],debit,vals[0]);persist();closeModal();return;
+ }
+ alert('فرم پشتیبانی‌نشده است.')
+}
+function renderLedgers(){
+ let bal=accountBalances(),body=document.querySelector('#ledgerTable tbody');if(body){body.innerHTML='';let running={};db.journal.slice().reverse().forEach(x=>{let a=x.debitAccount,c=x.creditAccount;running[a]=(running[a]||0)+x.amount;running[c]=(running[c]||0)-x.amount;let tr=document.createElement('tr');[x.date,x.number,x.desc,a+' / '+fmt(x.amount),c+' / '+fmt(x.amount),fmt(Math.abs(running[a]||0)),(running[a]||0)>=0?'بدهکار':'بستانکار'].forEach(v=>td(tr,v));body.appendChild(tr)})}
+ let tb=document.querySelector('#balancesTable tbody');if(tb){tb.innerHTML='';Object.keys(bal).sort().forEach((k,i)=>{let x=bal[k],net=x.d-x.c;let tr=document.createElement('tr');[String(1000+i),k,fmt(Math.max(0,net)),fmt(Math.max(0,-net))].forEach(v=>td(tr,v));tb.appendChild(tr)})}
+ let sumD=Object.values(bal).reduce((a,x)=>a+x.d,0),sumC=Object.values(bal).reduce((a,x)=>a+x.c,0),foot=document.querySelector('#balancesTable tfoot');if(foot)foot.innerHTML='<tr><td colspan="2">جمع کل</td><td>'+fmt(sumD)+'</td><td>'+fmt(sumC)+'</td></tr>';
+}
+function adjustBank(amount){if(!db.banks.length)db.banks.push({name:'بانک (ثبت عمومی)',branch:'',account:'',iban:'',balance:0});db.banks[0].balance+=amount}
+function renderBanks(){let tb=document.querySelector('#banks .tablewrap tbody');if(tb){tb.innerHTML='';db.banks.forEach(b=>{let tr=document.createElement('tr');[b.name,b.branch,b.account,b.iban,fmt(b.balance),'فعال'].forEach(v=>td(tr,v));tb.appendChild(tr)})}}
+function exportBackup(){let data={...db,backupVersion:2,backupDate:new Date().toISOString()},blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='hesabdari-zahra-ghavasi-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
+function importBackup(e){let f=e.target.files?.[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!Array.isArray(x.products)||!Array.isArray(x.sales)||!Array.isArray(x.journal))throw Error('invalid');if(!confirm('اطلاعات فعلی با محتوای پشتیبان جایگزین شود؟'))return;db=Object.assign(emptyDB(),x);db.settings=Object.assign(emptyDB().settings,x.settings||{});persist();settingsToUI();alert('بازیابی پشتیبان انجام شد.')}catch(err){alert('فایل پشتیبان معتبر نیست یا ساختار آن پشتیبانی نمی‌شود.')}};r.readAsText(f);e.target.value=''}
+settingsToUI();
+
+</script>
+</body></html>
